@@ -265,17 +265,19 @@
       explanation: q.explanation != null ? q.explanation : q.motivazione,
       confidence: q.confidence != null ? q.confidence : q.confidenza,
       ref: q.ref || null,
-      stato: q.stato != null ? q.stato : null
+      stato: q.stato != null ? q.stato : null,
+      fonte: q.fonte != null ? q.fonte : null
     }));
   }
 
   function init(){
-    fetch("data.json?v=15")
+    fetch("data.json?v=17")
       .then(r => r.json())
       .then(data => {
         ALL_QUESTIONS = normalizeQuestions(data);
         buildSearchIndex();
         buildTopicsList();
+        renderConfidenceCounts();
         buildSearchFilters();
         renderStats();
         bindEvents();
@@ -286,6 +288,23 @@
         $("#topics-list").innerHTML = "<p class='muted'>Impossibile caricare data.json. Se hai aperto il file direttamente nel browser, avvia un piccolo server locale (vedi README) oppure pubblica su GitHub Pages.</p>";
         console.error(err);
       });
+  }
+
+  // Mostra accanto a ogni filtro di confidenza quante domande lo soddisfano.
+  // Dalla banca dati v3.0 quasi tutte le risposte sono "Alta": senza il
+  // conteggio, "Solo da rivedere" sembrerebbe un filtro rotto invece che vuoto.
+  function renderConfidenceCounts(){
+    const counts = { all: ALL_QUESTIONS.length, Media: 0, Alta: 0 };
+    ALL_QUESTIONS.forEach(q => {
+      if(counts[q.confidence] != null) counts[q.confidence]++;
+    });
+    document.querySelectorAll(".conf-count").forEach(el => {
+      const n = counts[el.dataset.conf] || 0;
+      el.textContent = "(" + n + ")";
+      const input = el.closest("label").querySelector("input");
+      input.disabled = n === 0;
+      el.closest("label").classList.toggle("is-empty", n === 0);
+    });
   }
 
   function buildTopicsList(){

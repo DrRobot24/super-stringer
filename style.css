@@ -190,6 +190,8 @@ select, input[type=number]{
 }
 .choices input{ position:absolute; opacity:0; width:0; height:0; }
 .choices label:has(input:checked){ background: var(--court); color: var(--white); border-color: var(--court); }
+.conf-count{ opacity:.65; font-variant-numeric: tabular-nums; }
+.choices label.is-empty{ opacity:.45; cursor:not-allowed; }
 
 button{
   font-family: var(--font-display);

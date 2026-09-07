@@ -72,7 +72,7 @@ quiz_incordatore_fitp/
 ├── index.html      schermate dell'app: configurazione, archivio, quiz, risultati
 ├── style.css       stile visivo (temi, sfondo, schede argomenti)
 ├── app.js          logica: generazione quiz pesata, timer, punteggio, ricerca, salvataggio progressi
-├── data.json       le 360 domande (risposta, motivazione, argomento, confidenza, riferimento dispensa)
+├── data.json       le 360 domande (risposta, motivazione, argomento, confidenza, fonte, riferimento dispensa)
 ├── api/
 │   └── progress.js funzione serverless per il sync dei progressi (Upstash Redis)
 ├── vercel.json     configurazione deploy statico su Vercel
@@ -81,7 +81,7 @@ quiz_incordatore_fitp/
 │   ├── 2_macchine_attrezzature.pdf
 │   ├── 3_procedure.pdf
 │   ├── 4_genitori_maestri.pdf
-│   ├── Esame_Incordatore_FIT_360_RISPOSTE.xlsx   banca domande originale
+│   ├── domande sessione fixed-2026.xlsx          banca domande di lavoro
 │   └── tennis.webp                               immagine di sfondo
 └── README.md       questo file
 ```
@@ -99,17 +99,19 @@ Ogni domanda in `data.json` è un oggetto con questa struttura:
   "answer": "D",
   "explanation": "Motivazione della risposta corretta",
   "confidence": "Alta",
+  "fonte": "Commissione (risposte definitive esame tecnico)",
   "ref": { "pdf": "1_fisica_attrezzi.pdf", "label": "Fisica & attrezzi", "page": 101 }
 }
 ```
 
 - `id` — numero univoco della domanda nella banca originale (mostrato come `N°` durante il quiz).
-- `confidence` — quanto la risposta è stata verificata rispetto alle dispense ufficiali: `Alta` = verificata con sicurezza (304 domande), `Media` = da ricontrollare su testo e tabelle originali (56 domande). Le domande `Media` compaiono più spesso nei quiz.
+- `confidence` — quanto la risposta è stata verificata rispetto alle dispense ufficiali: `Alta` = risposta allineata al file definitivo della commissione (359 domande), `Media` = da ricontrollare (1 domanda, la N.200, che nel file ufficiale riporta due crocette). Le domande `Media` compaiono più spesso nei quiz. Dalla versione `3.0-definitiva` il filtro "solo da rivedere" seleziona quindi una sola domanda: accanto a ogni opzione l'app mostra il numero di domande corrispondenti.
+- `fonte` — provenienza della risposta ufficiale. Campo puramente informativo: il motore del quiz non lo usa.
 - `ref` — riferimento alla dispensa: file `pdf` in `public/`, `label` mostrata all'utente e `page` di partenza. Su risposta errata il quiz apre `public/<pdf>#page=<page>`. Se assente, viene mostrato un rimando generico alle dispense.
 
 ## Avvertenze
 
-Progetto indipendente creato a scopo di studio personale. Le domande e le risposte sono state preparate a partire dal materiale didattico dei corsi ufficiali FITP, ma **non sono un prodotto ufficiale** della Federazione Italiana Tennis e Padel e potrebbero contenere imprecisioni, specialmente nelle voci con confidenza "Media". Prima dell'esame, verifica sempre le informazioni sulle dispense ufficiali del corso.
+Progetto indipendente creato a scopo di studio personale. Le domande e le risposte sono state preparate a partire dal materiale didattico dei corsi ufficiali FITP e successivamente riallineate al file delle risposte definitive della commissione d'esame, ma **non sono un prodotto ufficiale** della Federazione Italiana Tennis e Padel. Prima dell'esame, verifica sempre le informazioni sulle dispense ufficiali del corso.
 
 ## Licenza
 

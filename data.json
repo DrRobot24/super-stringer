@@ -2,8 +2,10 @@
   "meta": {
     "titolo": "Esame Incordatore FITP - Banca Domande",
     "totale": 360,
-    "aggiornato": "2026-07-09",
-    "fonte": "Esame_Incordatore_FIT_360_RISPOSTE.xlsx (verifica su manuali corso pro-t-one) + domande_sessione_fixed_2026_.xlsx (sessione di studio in presenza, 27 risposte aggiornate)"
+    "aggiornato": "2026-09-07",
+    "versione": "3.0-definitiva",
+    "fonte": "risposte_definitive_esame_tecnico.xlsx - risposte ufficiali della commissione d'esame (allineamento 360/360)",
+    "note": "Tutte le 360 risposte sono state riallineate al file definitivo della commissione. 29 risposte modificate. La N.200 riporta due crocette nel file sorgente: confidenza Media."
   },
   "domande": [
     {
@@ -19,7 +21,8 @@
       "risposta": "D",
       "motivazione": "Stesso materiale: diametro maggiore = sezione maggiore = più rigida staticamente.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 2,
@@ -31,10 +34,11 @@
         "C": "possiedono un modulo elastico che cresce con l'aumentare del carico",
         "D": "possiedono un modulo elastico crescente-calante-crescente"
       },
-      "risposta": "C",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "risposta": "B",
+      "motivazione": "Risposta ufficiale: modulo elastico che rimane COSTANTE al crescere del carico. Attenzione: contrasta con la fisica nota del poliestere (modulo calante) e con la scelta del gruppo 2026 (C). Vince la commissione. [Fonte: risposte definitive commissione. Precedente in banca dati: A]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 3,
@@ -49,7 +53,8 @@
       "risposta": "D",
       "motivazione": "Stesso soft: 1,35 = diametro maggiore = più rigido = meno comfortevole.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 4,
@@ -64,7 +69,8 @@
       "risposta": "A",
       "motivazione": "Budello naturale = corda più potente (restituzione ~95%) e confortevole.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 5,
@@ -79,7 +85,8 @@
       "risposta": "B",
       "motivazione": "Legno = molto elastico/flessibile: vibra a bassa frequenza.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 6,
@@ -92,9 +99,10 @@
         "D": "nessuna delle precedenti"
       },
       "risposta": "C",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Regola ufficiale: non si possono tendere le verticali più di 2kg rispetto alle orizzontali. Vedi N.210, che è la domanda speculare. [Fonte: risposte definitive commissione. Precedente in banca dati: D]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 7,
@@ -109,7 +117,8 @@
       "risposta": "A",
       "motivazione": "L'impatto palla-corda dura circa 4-5 millisecondi.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 8,
@@ -124,7 +133,8 @@
       "risposta": "A",
       "motivazione": "Sì: per i mono il colore (ossidi ~5%) 'si sente eccome' (nero-grigio-blu=rigidezza, bianco-crema=morbidezza, rosso-arancio=pastosità); per i multi il bagno colore influisce su come le corde si spostano, quindi su comfort e presa rotazioni. [Verificato: slide p.148, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 9,
@@ -139,7 +149,8 @@
       "risposta": "A",
       "motivazione": "Formula del manuale 21,5/gauge=mm: 21,5/18≈1,19mm; tabella gauge 18→1,15-1,20mm. L'unica opzione compatibile con 1,19mm è 1,18-1,22mm. [Verificato: slide p.144 'Il diametro della corda - string gauge', doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 10,
@@ -151,10 +162,11 @@
         "C": "si a patto di differenziare alzando la tensione delle verticali",
         "D": "si a patto di differenziare alzando la tensione delle orizzontali"
       },
-      "risposta": "D",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "risposta": "A",
+      "motivazione": "Sì, differenziare le tensioni gestisce la deformazione differenziale. [Verificato: coerente con la catena fisica confermata su differenziazione tensioni]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 11,
@@ -169,7 +181,8 @@
       "risposta": "C",
       "motivazione": "Le orizzontali sono MENO tese delle verticali (5-15%) per gli attriti.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 12,
@@ -184,7 +197,8 @@
       "risposta": "A",
       "motivazione": "Sì, il suono incide in modo fondamentale sulla potenza PERCEPITA.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 13,
@@ -199,7 +213,8 @@
       "risposta": "B",
       "motivazione": "Feathering = movimento oscillatorio che facilita il passaggio delle orizzontali.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 14,
@@ -214,7 +229,8 @@
       "risposta": "D",
       "motivazione": "Weaving = intreccio sopra-sotto rispetto alle verticali installate.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 15,
@@ -229,7 +245,8 @@
       "risposta": "B",
       "motivazione": "Calibri differenziati mono-mono (V 1,25 su O 1,20): orizzontali più sottili favoriscono lo scorrimento/ritorno delle verticali (snap-back) = potenza percepita e presa di rotazioni; i calibri sottili sono associati a 'potenza e facilità di rotazioni'. [Verificato: slide p.144 e p.140, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 16,
@@ -244,7 +261,8 @@
       "risposta": "B",
       "motivazione": "Tassativo: orizzontali sempre dall'ALTO al basso.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 17,
@@ -259,7 +277,8 @@
       "risposta": "B",
       "motivazione": "16x19 ponte 4 archetti: 2 nodi standard fattibile senza ATW. [Verificato su slide 49/52 del corso Procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 18,
@@ -274,7 +293,8 @@
       "risposta": "D",
       "motivazione": "Sì, a parità di corda la tensione si confronta dal suono (ERT).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 19,
@@ -289,7 +309,8 @@
       "risposta": "D",
       "motivazione": "Il legno è meno rigido di vetro/carbonio/compositi: non più rigido di nessuna.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 20,
@@ -304,7 +325,8 @@
       "risposta": "A",
       "motivazione": "La perdita statica dipende da temperatura e umidità ambientale.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 21,
@@ -319,7 +341,8 @@
       "risposta": "C",
       "motivazione": "Le corde nylon/poliammide (syntgut-multi) hanno 'VALORE INCREMENTALE DELLA RIGIDEZZA STATICA': il modulo elastico cresce con il carico (incrudimento sopra i 22kg). [Verificato: slide p.125 e p.122, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 22,
@@ -334,7 +357,8 @@
       "risposta": "A",
       "motivazione": "21 orizzontali (dispari): 1ª e ultima dispari -> stesso weaving. [Verificato su slide 49/52 del corso Procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 23,
@@ -349,7 +373,8 @@
       "risposta": "C",
       "motivazione": "Con una sola pinza per procedere in modo appropriato serve la starting clamp (partenza dal centro con starting esterna al telaio; nei pattern a 4 nodi 'necessaria la partenza delle orizzontali con utilizzo della starting'). [Verificato: slide p.44 e p.48, doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 24,
@@ -364,7 +389,8 @@
       "risposta": "B",
       "motivazione": "Cross-over = passaggio errato all'esterno del telaio (accavallamento).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 25,
@@ -378,8 +404,9 @@
       },
       "risposta": "B",
       "motivazione": "Dopo il budello comparve per prima la sintetica nylon/synthetic-gut.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 26,
@@ -394,7 +421,8 @@
       "risposta": "C",
       "motivazione": "Rigidezza effettiva = funzione di geometria dell'ovale e spaziatura/pattern.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 27,
@@ -409,7 +437,8 @@
       "risposta": "A",
       "motivazione": "Con ponte a 3 archetti il pattern 2 nodi standard e' previsto solo per verticali della famiglia 18x; per le famiglie con meta'-verticali pari (16x, e cosi' 12x) serve il pattern 2 nodi ATW. La regola del manuale: contare gli archetti sul ponte e le corde verticali. [Verificato: slide p.49-50, doc 3_procedure - vedi nota edge case nel report]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 28,
@@ -422,9 +451,10 @@
         "D": "nessuna delle precedenti"
       },
       "risposta": "A",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Regola ufficiale sui calibri: calibro MAGGIORE sulle verticali = verticali più libere di spostarsi. Coerente con N.272 (speculare) e N.322. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 29,
@@ -439,7 +469,8 @@
       "risposta": "A",
       "motivazione": "19 orizzontali (dispari): 1ª e ultima dispari -> stesso weaving. [Verificato su slide 49/52 del corso Procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 30,
@@ -454,7 +485,8 @@
       "risposta": "D",
       "motivazione": "Burning = bruciatura per eccessiva velocità di passaggio.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 31,
@@ -469,7 +501,8 @@
       "risposta": "B",
       "motivazione": "18 orizzontali (pari): 1ª (dispari) e ultima (pari) -> weaving contrapposto. [Verificato su slide 49/52 del corso Procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 32,
@@ -484,7 +517,8 @@
       "risposta": "A",
       "motivazione": "CORRETTO (slide 52, svantaggi Universal/Wilson Box): problematica reale = hard-weaves crescenti verso il basso, non errore su verticali.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 33,
@@ -497,9 +531,10 @@
         "D": "non aiuta a migliorare il controllo assoluto sulle giocate piatte"
       },
       "risposta": "C",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Calibro maggiore sulle ORIZZONTALI = maggiore DURATA. Coerente con N.182, N.292, N.333: orizzontali grosse = durata e controllo, non potenza/rotazioni. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 34,
@@ -513,8 +548,9 @@
       },
       "risposta": "D",
       "motivazione": "'Snorkeling' non è un difetto codificato (2 opzioni identiche) -> nulla.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 35,
@@ -529,7 +565,8 @@
       "risposta": "C",
       "motivazione": "Puller = testa mobile: sistema di bloccaggio e trazione della corda.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 36,
@@ -544,7 +581,8 @@
       "risposta": "D",
       "motivazione": "Notching = piccola intaccatura/usura sulla corda.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 37,
@@ -559,7 +597,8 @@
       "risposta": "A",
       "motivazione": "Buttcap = tappo di fondo del manico.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 38,
@@ -574,7 +613,8 @@
       "risposta": "C",
       "motivazione": "Diablo: con corde delicate, per limitare lo stress sul filamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 39,
@@ -589,7 +629,8 @@
       "risposta": "B",
       "motivazione": "Tensione scelta per DEFORMARE il filamento e attivarne la risposta.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 40,
@@ -604,7 +645,8 @@
       "risposta": "D",
       "motivazione": "Carbonio 100% più rigido di vetro/compositi: non meno rigido di nessuna.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 41,
@@ -619,7 +661,8 @@
       "risposta": "C",
       "motivazione": "Massa minore = più vibrazioni: 280g (più leggera) vibra più della 300g.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 42,
@@ -634,7 +677,8 @@
       "risposta": "A",
       "motivazione": "Mis-weave = non rispetta la sequenza sotto-sopra rispetto alle verticali.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 43,
@@ -649,7 +693,8 @@
       "risposta": "A",
       "motivazione": "Twisting = piegatura ad elica della corda sotto trazione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 44,
@@ -664,7 +709,8 @@
       "risposta": "A",
       "motivazione": "Gommino: agisce sul SUONO della corda (frequenze medio-alte).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 45,
@@ -679,7 +725,8 @@
       "risposta": "D",
       "motivazione": "Draw-back = ritorno della pinza dopo il rilascio della corda.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 46,
@@ -694,7 +741,8 @@
       "risposta": "A",
       "motivazione": "Il draw back (flessione-rilascio del sistema pinza-stelo-base) è misura della qualità della macchina; ogni mm di corda perso = perdita di tensione ~0,5-1,5kg (500-1500g). [Verificato: slide p.43, doc 2_macchine_attrezzature + p.32 doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 47,
@@ -709,7 +757,8 @@
       "risposta": "C",
       "motivazione": "La tabella FIT 'Tipologia attivita per livello' associa GREEN (under 12, coccodrillo) a racchette 25\"-26\" (fino Junior); Super Green under 14 usa 26\"-27\". Telai 25\"-26\" -> pallina GREEN. [Verificato: slide 7, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 48,
@@ -724,7 +773,8 @@
       "risposta": "D",
       "motivazione": "Kramer: il MASSIMO peso che riesci a manovrare con agio.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 49,
@@ -739,7 +789,8 @@
       "risposta": "B",
       "motivazione": "Gommino fuori dall'area di gioco (sopra la 1ª/sotto l'ultima o laterale).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 50,
@@ -754,7 +805,8 @@
       "risposta": "A",
       "motivazione": "Esistono strumenti elettronici (ERT) e meccanici: valore RELATIVO.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 51,
@@ -769,7 +821,8 @@
       "risposta": "B",
       "motivazione": "Tabella FIT 'Tipologia attività per livello': cerbiatto (ORANGE under 8) = 21\"-23\"; super cerbiatto (SUPER ORANGE under 10) = 23\"-25\". L'opzione 15\"-17\" non corrisponde ad alcun livello della tabella; quella che copre il range del cerbiatto è 19\"-21\"-23\". [Verificato: slide p.7, doc 1_fisica_attrezzi - edge case: nessuna opzione copre esattamente 21\"-25\"]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 52,
@@ -784,7 +837,8 @@
       "risposta": "D",
       "motivazione": "Bumperguard = paracolpi di testa.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 53,
@@ -799,7 +853,8 @@
       "risposta": "D",
       "motivazione": "Piano per lavorare senza piegarsi, braccia a ~90° (ergonomia).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 54,
@@ -814,7 +869,8 @@
       "risposta": "A",
       "motivazione": "Elettronica constant-pull = più efficace nella restituzione tensione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 55,
@@ -828,8 +884,9 @@
       },
       "risposta": "C",
       "motivazione": "Verticale a sezione maggiore = più rigida; minimizzando attriti si esalta lo snapback.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 56,
@@ -844,7 +901,8 @@
       "risposta": "A",
       "motivazione": "A parità di tensione un piatto piccolo (corde corte) è più RIGIDO.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 57,
@@ -859,7 +917,8 @@
       "risposta": "D",
       "motivazione": "Dampener: assorbe le vibrazioni della CORDA in termini acustici.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 58,
@@ -874,7 +933,8 @@
       "risposta": "D",
       "motivazione": "Racchetta standard = 27\" = 686mm.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 59,
@@ -889,7 +949,8 @@
       "risposta": "D",
       "motivazione": "Controllo tensione reale al termine di OGNI incordatura.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 60,
@@ -904,7 +965,8 @@
       "risposta": "B",
       "motivazione": "Epicondilite ('tennis elbow') -> tecnicamente legata al ROVESCIO.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 61,
@@ -919,7 +981,8 @@
       "risposta": "B",
       "motivazione": "Slide 'LA PALLA ORANGE - DEP -50%/-60%': 'Coefficiente di restituzione COR 41-47% - ±45%' (lasciata cadere da 100cm rimbalza dai 47-53cm). [Verificato: slide 21, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 62,
@@ -934,7 +997,8 @@
       "risposta": "A",
       "motivazione": "Corde meno tese = più potenza percepita, parabole più alte/lunghe.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 63,
@@ -949,7 +1013,8 @@
       "risposta": "A",
       "motivazione": "Per raddrizzare/allineare le corde si usa il set-off tool (raddrizzatore). [Verificato: slide p.62, doc 2_macchine_attrezzature]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 64,
@@ -964,7 +1029,8 @@
       "risposta": "C",
       "motivazione": "Slide 'LA PALLA GREEN - DEP -25%/-30%': 'Coefficiente di restituzione COR 47-53% - ±50%'. [Verificato: slide 20, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 65,
@@ -979,7 +1045,8 @@
       "risposta": "C",
       "motivazione": "Nell'ibrido gli attriti hanno ruolo determinante nel comportamento dinamico.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 66,
@@ -994,7 +1061,8 @@
       "risposta": "A",
       "motivazione": "Nell'ibrido le rigidezze delle corde hanno ruolo determinante.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 67,
@@ -1009,7 +1077,8 @@
       "risposta": "C",
       "motivazione": "Telaio leggero (<280-285g) -> multifilamento/syntgut (bassa rigidezza dinamica).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 68,
@@ -1022,9 +1091,10 @@
         "D": "16-20kg"
       },
       "risposta": "D",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Telaio junior 26\": tensione media ufficiale 16-20kg. [Fonte: risposte definitive commissione. Precedente in banca dati: C]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 69,
@@ -1039,7 +1109,8 @@
       "risposta": "B",
       "motivazione": "Soft-poly è più morbida del poly a parità di sezione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 70,
@@ -1054,7 +1125,8 @@
       "risposta": "D",
       "motivazione": "Telaio junior -> multifilamento/syntgut (morbida, basso shock).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 71,
@@ -1069,7 +1141,8 @@
       "risposta": "A",
       "motivazione": "Racchette leggere -> corde a bassa rigidezza dinamica per minimizzare lo shock.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 72,
@@ -1084,7 +1157,8 @@
       "risposta": "D",
       "motivazione": "Pulizia macchina a cadenza regolare in relazione all'uso.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 73,
@@ -1099,7 +1173,8 @@
       "risposta": "D",
       "motivazione": "Problemi al gomito -> 16-22kg con corda a bassa rigidezza dinamica.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 74,
@@ -1114,7 +1189,8 @@
       "risposta": "A",
       "motivazione": "Gli string savers limitano lo spostamento delle corde -> piatto più rigido.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 75,
@@ -1128,8 +1204,9 @@
       },
       "risposta": "B",
       "motivazione": "Limite di buona pratica fra V e O = circa 2kg (oltre rischio garanzia).",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 76,
@@ -1144,7 +1221,8 @@
       "risposta": "B",
       "motivazione": "Seguo le indicazioni della casa purché non creino passaggi inadeguati.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 77,
@@ -1157,9 +1235,10 @@
         "D": "punteruolo o un pezzo di legno di castagno"
       },
       "risposta": "A",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Per serrare il nodo ci si aiuta con la STARTING CLAMP. [Fonte: risposte definitive commissione. Precedente in banca dati: C]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 78,
@@ -1172,9 +1251,10 @@
         "D": "syntgut - budello - kevlar - multifilamento - monofilamento"
       },
       "risposta": "B",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Ordine ufficiale di potenza crescente: kevlar < poliestere < multifilamento < syntgut < budello. [Fonte: risposte definitive commissione. Precedente in banca dati: A]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 79,
@@ -1189,7 +1269,8 @@
       "risposta": "A",
       "motivazione": "Il numero di orizzontali determina la densita' del pattern: 'pattern denso -> alta rigidezza statica del piatto, pattern largo -> bassa' e la rigidezza del piatto governa controllo (e spazio di movimento/rotazioni); 'la traiettoria di uscita dipende dal pattern e dal drilling'. [Verificato: slide p.68 doc 2_macchine_attrezzature + p.101 e p.103 doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 80,
@@ -1204,7 +1285,8 @@
       "risposta": "D",
       "motivazione": "Ibrido mono-multi: tipo, calibro e tensioni scelti in base agli obiettivi.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 81,
@@ -1219,7 +1301,8 @@
       "risposta": "B",
       "motivazione": "Nell'ibrido si accoppiano corde di rigidezza differenziata per massimizzare movimento e ritorno snap-back delle corde ('massimizzazione degli effetti trasmessi'). [Verificato: slide p.137 (nota su presa di spin e rigidezza differenziata) e p.149, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 82,
@@ -1234,7 +1317,8 @@
       "risposta": "A",
       "motivazione": "Nell'ibrido tradizionale il mono va sulle verticali: sono le verticali che si muovono e ritornano (snap-back) determinando potenza percepita e controllo in funzione di elasticità e tensione. [Verificato: slide p.137, p.149 e p.152, doc 1_fisica_attrezzi - verifica per principio, vedi report]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 83,
@@ -1249,7 +1333,8 @@
       "risposta": "C",
       "motivazione": "Mono ai bambini <12-14: rischio shock da impatto e infortuni.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 84,
@@ -1264,7 +1349,8 @@
       "risposta": "D",
       "motivazione": "Più corta (stesso peso) = meno inerzia = più maneggevole.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 85,
@@ -1279,7 +1365,8 @@
       "risposta": "A",
       "motivazione": "La pallina più morbida fra queste è la red.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 86,
@@ -1294,7 +1381,8 @@
       "risposta": "D",
       "motivazione": "Slide 'LA PALLA YELLOW - STANDARD': 'Coefficiente di restituzione COR 53-58%' (lasciata cadere da 100cm rimbalza dai 53-58cm). [Verificato: slide 19, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 87,
@@ -1308,8 +1396,9 @@
       },
       "risposta": "C",
       "motivazione": "Differenza V-O >2kg: rischio deformazione tale da far decadere la garanzia.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 88,
@@ -1324,7 +1413,8 @@
       "risposta": "B",
       "motivazione": "Slide 'LA PALLA ORANGE': 'PESO 36-47 grammi - ±45 grammi' (tabella ITF Stage 2 Orange: 36.0-46.9 g). [Verificato: slide 21, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 89,
@@ -1337,9 +1427,10 @@
         "D": "Di non preoccuparsi e continuare a giocare perché passerà"
       },
       "risposta": "B",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Problemi alla spalla: si interviene su tecnica di gioco e dotazione tecnica limitata alla RACCHETTA (opzione senza 'corde'). Confronta N.225 e N.334. [Fonte: risposte definitive commissione. Precedente in banca dati: C]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 90,
@@ -1354,7 +1445,8 @@
       "risposta": "B",
       "motivazione": "Tabella FIT: delfino (RED under 7) = racchette 19\"-21\". [Verificato: slide p.7, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 91,
@@ -1369,7 +1461,8 @@
       "risposta": "C",
       "motivazione": "ATW = incordare a 2 nodi iniziando le orizzontali dall'alto al basso.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 92,
@@ -1384,7 +1477,8 @@
       "risposta": "A",
       "motivazione": "Slide 'LA PALLA RED - DEP': tabella ITF Stage 3 RED FOAM = 25.0-43.0 g; testo 'PESO 25-36-49 grammi - ±40-45 grammi. Esiste sia la versione in spugna (per i piu piccoli) che in gomma'. L'unica opzione compatibile (parte da 25 g) e' la A. [Verificato: slide 22, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 93,
@@ -1399,7 +1493,8 @@
       "risposta": "A",
       "motivazione": "Slide 'LA PALLA RED - DEP': 'PESO 25-36-49 grammi - ±40-45 grammi' (foam 25-43 g, standard 36-49 g). L'opzione A (25-46g) e' l'unica che copre il range red partendo da 25 g; la B (36-47) corrisponde invece alla orange. [Verificato: slide 22, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 94,
@@ -1414,7 +1509,8 @@
       "risposta": "C",
       "motivazione": "Si passa al 27\" quando lo si muove alla stessa velocità del 26\".",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 95,
@@ -1429,7 +1525,8 @@
       "risposta": "A",
       "motivazione": "Profilo maggiore = più rigido: 21mm più rigida di 20mm.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 96,
@@ -1444,7 +1541,8 @@
       "risposta": "C",
       "motivazione": "Tabella FIT: coccodrillo (GREEN under 12) = racchette 25\"-26\". [Verificato: slide p.7, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 97,
@@ -1459,7 +1557,8 @@
       "risposta": "B",
       "motivazione": "Si passa a una racchetta più pesante quando la si muove come quella leggera.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 98,
@@ -1474,7 +1573,8 @@
       "risposta": "B",
       "motivazione": "Convenzione del manuale: il verso della racchetta si controlla con il logo del tappo ('disporre la racchetta con il logo del tappo verso l'alto... per non sbagliarsi'); il logo sulle corde si appone coerentemente allo stesso verso del tappo. [Verificato: slide p.43, doc 3_procedure - verifica per principio, vedi report]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 99,
@@ -1489,7 +1589,8 @@
       "risposta": "D",
       "motivazione": "Pattern denso-fitto = controllo in fase di spinta.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 100,
@@ -1504,7 +1605,8 @@
       "risposta": "C",
       "motivazione": "I grommet si rovinano dove si realizzano i nodi: nel pattern book i nodi cadono agli angoli bassi (~ore 5-7) e in alto (~ore 11-1); i nodi vanno 'nei punti indicati dal produttore, nel primo foro utile'. [Verificato: slide p.47-52 e p.55, doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 101,
@@ -1519,7 +1621,8 @@
       "risposta": "B",
       "motivazione": "Profilo 30mm = racchetta rigida orientata a spinta/potenza.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 102,
@@ -1534,7 +1637,8 @@
       "risposta": "B",
       "motivazione": "Racchette profilate-moderne (tweener): 'caratterizzate da pesi medi 290-310g nude, inerzia 315-330 kgcmq'. L'opzione 290-305g è quella compresa nel range del manuale. [Verificato: slide p.51, doc 4_genitori_maestri]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 103,
@@ -1548,8 +1652,9 @@
       },
       "risposta": "B",
       "motivazione": "Differenza O-V >2kg: rischio deformazione tale da far decadere la garanzia.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 104,
@@ -1564,7 +1669,8 @@
       "risposta": "A",
       "motivazione": "Durata meccanica = tempo utile a rottura del filamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 105,
@@ -1579,7 +1685,8 @@
       "risposta": "B",
       "motivazione": "Durata dinamica = tempo utile per la risposta elasto-dinamica del filamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 106,
@@ -1594,7 +1701,8 @@
       "risposta": "C",
       "motivazione": "Per un confronto corretto: stessa corda e stessa tensione della precedente.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 107,
@@ -1609,7 +1717,8 @@
       "risposta": "A",
       "motivazione": "Sì: minore rigidezza del piatto = maggiore spinta (potenza percepita); la differenziazione delle tensioni è un vantaggio previsto (pattern 4 nodi: 'possibilità di differenziare le tensioni'). [Verificato: slide p.101 doc 1_fisica_attrezzi + slide p.48 doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 108,
@@ -1624,7 +1733,8 @@
       "risposta": "A",
       "motivazione": "Sì: minore rigidezza del piatto = maggiore spinta-COMFORT e minore shock; differenziando le tensioni si modula la rigidezza del piatto. [Verificato: slide p.101 doc 1_fisica_attrezzi + slide p.48 doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 109,
@@ -1639,7 +1749,8 @@
       "risposta": "D",
       "motivazione": "24-22kg (V>O) è fattibile: 'nessuna delle precedenti' (negano possibilità). [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 110,
@@ -1654,7 +1765,8 @@
       "risposta": "C",
       "motivazione": "XL = lunghezza maggiore dello standard.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 111,
@@ -1668,8 +1780,9 @@
       },
       "risposta": "C",
       "motivazione": "L3 4 3/8 = perimetro del manico in pollici, comprensivo di grip.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 112,
@@ -1684,7 +1797,8 @@
       "risposta": "A",
       "motivazione": "Sì, le dimensioni del manico influenzano l'insorgere di patologie al braccio.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 113,
@@ -1699,7 +1813,8 @@
       "risposta": "A",
       "motivazione": "Carbonio HM (high modulus) = il più rigido.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 114,
@@ -1714,7 +1829,8 @@
       "risposta": "A",
       "motivazione": "Il pre-stretch stabilizza tensionalmente e irrigidisce leggermente la corda.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 115,
@@ -1729,7 +1845,8 @@
       "risposta": "C",
       "motivazione": "Massima potenza in poly: basso modulo elastico e sottile 1,18-1,25mm.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 116,
@@ -1744,7 +1861,8 @@
       "risposta": "B",
       "motivazione": "Lo snapback del poliestere è favorito dal limitato attrito fra le corde.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 117,
@@ -1759,7 +1877,8 @@
       "risposta": "D",
       "motivazione": "Sconsiglio il kevlar a chi cerca comfort/protezione (è rigidissimo).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 118,
@@ -1774,7 +1893,8 @@
       "risposta": "C",
       "motivazione": "Weaving one-ahead = weaving della corda successiva a quella in trazione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 119,
@@ -1789,7 +1909,8 @@
       "risposta": "C",
       "motivazione": "Il prestretch e' un'azione di allineamento e stabilizzazione molecolare della corda (trazione-rilascio-trazione) che limita la plasticizzazione: un processo di assestamento/'rodaggio'. [Verificato: slide p.156-157, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 120,
@@ -1802,9 +1923,10 @@
         "D": "nessuno delle precedenti"
       },
       "risposta": "C",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Il prestretch IRRIGIDISCE la corda e può quindi creare problemi alle articolazioni. [Fonte: risposte definitive commissione. Precedente in banca dati: A]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 121,
@@ -1819,7 +1941,8 @@
       "risposta": "D",
       "motivazione": "Taratura a cadenza regolare in relazione a uso/temperatura/spostamenti.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 122,
@@ -1834,7 +1957,8 @@
       "risposta": "D",
       "motivazione": "Più importante: la combinazione che consente la massima velocità di movimento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 123,
@@ -1849,7 +1973,8 @@
       "risposta": "A",
       "motivazione": "Lo snapback del poliestere è sfavorito dall'elevato attrito fra le corde.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 124,
@@ -1863,8 +1988,9 @@
       },
       "risposta": "C",
       "motivazione": "Primo grande customizzatore storico: Warren Bosworth.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 125,
@@ -1879,7 +2005,8 @@
       "risposta": "B",
       "motivazione": "Widebody = aumento della rigidità tramite aumento del profilo-spessore.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 126,
@@ -1894,7 +2021,8 @@
       "risposta": "D",
       "motivazione": "Macchina migliore: elettronica a trazione lineare.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 127,
@@ -1908,8 +2036,9 @@
       },
       "risposta": "D",
       "motivazione": "Trazionando 2 corde alla volta si perde tensione >2kg.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 128,
@@ -1924,7 +2053,8 @@
       "risposta": "D",
       "motivazione": "Attenzione a un eventuale eccessivo schiacciamento del filamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 129,
@@ -1939,7 +2069,8 @@
       "risposta": "A",
       "motivazione": "La drop-weight è a trazione costante: il peso applica la coppia finché resta applicato; la crank invece 'raggiunge la tensione per un attimo e NON la mantiene'. [Verificato: slide p.10 e p.15, doc 2_macchine_attrezzature]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 130,
@@ -1954,7 +2085,8 @@
       "risposta": "C",
       "motivazione": "La tensione elevata favorisce il controllo.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 131,
@@ -1969,7 +2101,8 @@
       "risposta": "A",
       "motivazione": "Il mancato raddrizzamento causa perdita di tensione: 'ogni mm di corda perso determina una perdita da 0,5kg a 1,5kg' (fino a >5% della tensione tipica 20-25kg). [Verificato: slide p.32 'Raddrizzare le corde è fondamentale', doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 132,
@@ -1984,7 +2117,8 @@
       "risposta": "D",
       "motivazione": "Carbonio alto modulo e leggero = molto rigido, vibrazioni elevate.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 133,
@@ -1999,7 +2133,8 @@
       "risposta": "D",
       "motivazione": "La palla standard (più dura) trasmette maggiore shock.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 134,
@@ -2014,7 +2149,8 @@
       "risposta": "A",
       "motivazione": "Minore shock: orange (0,65kg/mm, la meno rigida).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 135,
@@ -2027,9 +2163,10 @@
         "D": "la palla gialla no-pressure / training"
       },
       "risposta": "D",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Maggiore shock da impatto: palla gialla no-pressure / training. [Fonte: risposte definitive commissione. Precedente in banca dati: C]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 136,
@@ -2042,9 +2179,10 @@
         "D": "si deve porre attenzione a posizionare la starting a contatto con la pinza o del telaio o del pad"
       },
       "risposta": "C",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Starting clamp da posizionare a 1-2mm dal telaio o dal pad. [Fonte: risposte definitive commissione. Precedente in banca dati: D]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 137,
@@ -2059,7 +2197,8 @@
       "risposta": "B",
       "motivazione": "La tensione bassa favorisce la potenza.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 138,
@@ -2073,8 +2212,9 @@
       },
       "risposta": "B",
       "motivazione": "Starting clamp con il minimo angolo possibile rispetto al telaio.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 139,
@@ -2089,7 +2229,8 @@
       "risposta": "B",
       "motivazione": "Per tagliare le corde si usa il tronchesino.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 140,
@@ -2102,9 +2243,10 @@
         "D": "è indifferente"
       },
       "risposta": "B",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "In fase di sblocco: apro prima la BASE, poi sblocco la pinza. [Fonte: risposte definitive commissione. Precedente in banca dati: A]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 141,
@@ -2119,7 +2261,8 @@
       "risposta": "A",
       "motivazione": "La corda più recente è il poliestere - monofilamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 142,
@@ -2134,7 +2277,8 @@
       "risposta": "B",
       "motivazione": "Top-bottom per minimizzare la deformazione e massimizzare la resa.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 143,
@@ -2149,7 +2293,8 @@
       "risposta": "D",
       "motivazione": "No: le verticali si incordano sempre dal centro, simmetricamente.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 144,
@@ -2164,7 +2309,8 @@
       "risposta": "C",
       "motivazione": "Massimo comfort: corda a limitata rigidezza, installata a bassa tensione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 145,
@@ -2179,7 +2325,8 @@
       "risposta": "A",
       "motivazione": "Kevlar (estremo) a chi cerca massima durabilità meccanica a rottura.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 146,
@@ -2194,7 +2341,8 @@
       "risposta": "A",
       "motivazione": "Sì, è possibile applicare il pre-stretch a una corda monofilamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 147,
@@ -2209,7 +2357,8 @@
       "risposta": "A",
       "motivazione": "Alto modulo elastico = corda rigida, limitato allungamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 148,
@@ -2224,7 +2373,8 @@
       "risposta": "C",
       "motivazione": "Comportamento plastico = elevato allungamento e limitato ritorno.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 149,
@@ -2239,7 +2389,8 @@
       "risposta": "A",
       "motivazione": "Sì, la junior si deforma per il peso/massa limitato e la struttura leggera.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 150,
@@ -2253,8 +2404,9 @@
       },
       "risposta": "B",
       "motivazione": "Limite di buona pratica V-O = circa 2kg (garanzia).",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 151,
@@ -2269,7 +2421,8 @@
       "risposta": "A",
       "motivazione": "Massima potenza: corde a limitata rigidezza, a bassa tensione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 152,
@@ -2284,7 +2437,8 @@
       "risposta": "A",
       "motivazione": "Dampener = gommino anti-vibrazioni.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 153,
@@ -2299,7 +2453,8 @@
       "risposta": "A",
       "motivazione": "Fibra di vetro leggera = molto elastica, vibrazioni a bassa frequenza.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 154,
@@ -2313,8 +2468,9 @@
       },
       "risposta": "D",
       "motivazione": "Più difficile col nodo: corda elastica (basso modulo) con elevato ritorno.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 155,
@@ -2329,7 +2485,8 @@
       "risposta": "C",
       "motivazione": "Funzione nodo: tira la corda del nodo a tensione superiore alle altre.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 156,
@@ -2344,7 +2501,8 @@
       "risposta": "D",
       "motivazione": "La sovratensione nodo limita la perdita di tensione dovuta al nodo.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 157,
@@ -2359,7 +2517,8 @@
       "risposta": "D",
       "motivazione": "Budello ben montato: bassa rigidezza dinamica e ottima durata dinamica.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 158,
@@ -2374,7 +2533,8 @@
       "risposta": "D",
       "motivazione": "Massima potenza: budello.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 159,
@@ -2389,7 +2549,8 @@
       "risposta": "B",
       "motivazione": "Budello montato male: elevato assestamento iniziale e perdita di tensione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 160,
@@ -2404,7 +2565,8 @@
       "risposta": "D",
       "motivazione": "Costo di produzione più alto: budello naturale.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 161,
@@ -2419,7 +2581,8 @@
       "risposta": "A",
       "motivazione": "Nel posizionare la starting clamp ci si assicura che non induca danni al telaio: si usa uno spacer-pad esterno al telaio. [Verificato: slide p.44 (regole, punto 2), doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 162,
@@ -2433,8 +2596,9 @@
       },
       "risposta": "B",
       "motivazione": "Mono: uscita più nervosa e suono secco -> sensazione di più potenza.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 163,
@@ -2449,7 +2613,8 @@
       "risposta": "C",
       "motivazione": "La rigidezza del piatto cresce con la tensione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 164,
@@ -2464,7 +2629,8 @@
       "risposta": "B",
       "motivazione": "La perdita del nodo si può limitare ma non eliminare del tutto.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 165,
@@ -2479,7 +2645,8 @@
       "risposta": "B",
       "motivazione": "Massima presa rotazioni: poliestere (snapback).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 166,
@@ -2494,7 +2661,8 @@
       "risposta": "A",
       "motivazione": "Pre-stretch 20% a 20kg: arriva 20 -> sovratensiona 24 -> ritorna 20.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 167,
@@ -2509,7 +2677,8 @@
       "risposta": "C",
       "motivazione": "V più alte/O più basse: potenza percepita, rotazioni e comfort (snapback). [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 168,
@@ -2524,7 +2693,8 @@
       "risposta": "D",
       "motivazione": "Basso modulo elastico = corda elastica, marcato allungamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 169,
@@ -2538,8 +2708,9 @@
       },
       "risposta": "B",
       "motivazione": "Più facile col nodo: corda rigida (poca deformazione) con limitato ritorno.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 170,
@@ -2554,7 +2725,8 @@
       "risposta": "D",
       "motivazione": "Comportamento elastico = elevato allungamento ed elevato ritorno.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 171,
@@ -2569,7 +2741,8 @@
       "risposta": "B",
       "motivazione": "Poly allungamento+poco ritorno: morbida iniziale, plastica, calo tensione elevato.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 172,
@@ -2584,7 +2757,8 @@
       "risposta": "B",
       "motivazione": "Massima presa rotazioni (ibrido): minimizzare gli attriti fra le corde.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 173,
@@ -2599,7 +2773,8 @@
       "risposta": "A",
       "motivazione": "V più basse/O più alte: maggiore controllo. [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 174,
@@ -2614,7 +2789,8 @@
       "risposta": "D",
       "motivazione": "Poly poco allungamento+poco ritorno: scarsa morbidezza, scarso comfort.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 175,
@@ -2629,7 +2805,8 @@
       "risposta": "A",
       "motivazione": "Poliammide allungamento+ritorno marcati: morbida, marcata elasticità.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 176,
@@ -2644,7 +2821,8 @@
       "risposta": "D",
       "motivazione": "La corda più antica: budello naturale.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 177,
@@ -2659,7 +2837,8 @@
       "risposta": "A",
       "motivazione": "Costo di produzione minore: poliestere - monofilamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 178,
@@ -2674,7 +2853,8 @@
       "risposta": "D",
       "motivazione": "Tempi di produzione più lunghi: budello (circa 14 giorni).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 179,
@@ -2689,7 +2869,8 @@
       "risposta": "D",
       "motivazione": "Corde con basso coefficiente di frizione si spostano più facilmente: maggiore propensione alla presa delle rotazioni (snap-back). [Verificato: slide p.140 e p.145, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 180,
@@ -2704,7 +2885,8 @@
       "risposta": "D",
       "motivazione": "Profilo 25mm meno rigido di 27mm (profilo maggiore = più rigido).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 181,
@@ -2719,7 +2901,8 @@
       "risposta": "A",
       "motivazione": "16x19: 19 orizzontali (dispari) -> 1ª e ultima stesso weaving. [Verificato su slide 49/52 del corso Procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 182,
@@ -2732,9 +2915,10 @@
         "D": "non aiuta a migliorare il controllo assoluto sulle giocate piatte"
       },
       "risposta": "B",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Calibro maggiore sulle orizzontali NON aiuta la potenza percepita né la presa di rotazioni. Coerente con N.33, N.292, N.333. [Fonte: risposte definitive commissione. Precedente in banca dati: D]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 183,
@@ -2749,7 +2933,8 @@
       "risposta": "C",
       "motivazione": "La slide indica 'carico trasmesso a 120km/h pari a circa 10kg' (=10000g, opzione D riferita a 120km/h): in proporzione a 70km/h il carico e' ~5,8kg, coerente con l'opzione 5500g. [Verificato: slide p.102, doc 1_fisica_attrezzi - valore a 70km/h derivato in proporzione, vedi report]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 184,
@@ -2764,7 +2949,8 @@
       "risposta": "C",
       "motivazione": "Slide 'LA PALLA GREEN - DEP -25%/-30%': 'PESO 47-52 grammi - ±50 grammi' (tabella ITF Stage 1 Green: 47.0-51.5 g). [Verificato: slide 20, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 185,
@@ -2779,7 +2965,8 @@
       "risposta": "A",
       "motivazione": "Slide '26\" -> 250g': la media misurata dei modelli junior 26\" è 236,1g (modelli da 220 a 258g). Il peso MEDIO ricade in 230-250g, non in 250-270g. [Verificato: slide p.23, doc 4_genitori_maestri - edge case: il titolo della slide indica 250g come valore tondo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 186,
@@ -2794,7 +2981,8 @@
       "risposta": "B",
       "motivazione": "Grommet con verso obbligato: rispetto le indicazioni della casa.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 187,
@@ -2809,7 +2997,8 @@
       "risposta": "C",
       "motivazione": "Pre-stretch 10% a 20kg: arriva 20 -> sovratensiona 22 -> ritorna 20.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 188,
@@ -2824,7 +3013,8 @@
       "risposta": "D",
       "motivazione": "Maggiore shock: yellow (restituzione 55%, la più dura).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 189,
@@ -2838,8 +3028,9 @@
       },
       "risposta": "C",
       "motivazione": "Nodo 10% a 20kg: sovratensiona 22 e NON ritorna (resta sul nodo).",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 190,
@@ -2853,8 +3044,9 @@
       },
       "risposta": "A",
       "motivazione": "Caldo: modulo minore (più morbide), perdono più tensione.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 191,
@@ -2868,8 +3060,9 @@
       },
       "risposta": "B",
       "motivazione": "Freddo: modulo maggiore (più rigide), perdono minore tensione.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 192,
@@ -2884,7 +3077,8 @@
       "risposta": "C",
       "motivazione": "Titolo slide: 'LA PALLA GREEN - DEP -25%/-30%': la green e' depressurizzata del 25% (fino al 30%) rispetto alla palla standard. [Verificato: slide 20, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 193,
@@ -2899,7 +3093,8 @@
       "risposta": "B",
       "motivazione": "Titolo slide: 'LA PALLA ORANGE - DEP -50%/-60%', con 'COR 41-47% - ±45%': la orange e' depressurizzata del 50% e ha coefficiente di restituzione ~45%, coerente con l'opzione B. [Verificato: slide 21, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 194,
@@ -2914,7 +3109,8 @@
       "risposta": "A",
       "motivazione": "Controllo (ibrido): MINIMIZZARE lo spostamento delle corde.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 195,
@@ -2929,7 +3125,8 @@
       "risposta": "A",
       "motivazione": "Racchetta sul piatto: logo del tappo verso l'alto.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 196,
@@ -2944,7 +3141,8 @@
       "risposta": "C",
       "motivazione": "Grommet molto danneggiati: propongo la loro sostituzione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 197,
@@ -2959,7 +3157,8 @@
       "risposta": "D",
       "motivazione": "Matassa commerciale più diffusa: 200-220m.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 198,
@@ -2974,7 +3173,8 @@
       "risposta": "D",
       "motivazione": "Il mono nasce in misura preponderante per controllo - spin (snapback).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 199,
@@ -2989,7 +3189,8 @@
       "risposta": "A",
       "motivazione": "Rigidezza scelta per deformare il filamento e attivarne la risposta.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 200,
@@ -3002,9 +3203,10 @@
         "D": "200-220m"
       },
       "risposta": "B",
-      "motivazione": "Il budello si propone in set da circa 12-13m.",
-      "confidenza": "Alta",
-      "stato": "Risolta"
+      "motivazione": "ATTENZIONE: il file ufficiale riporta DUE crocette (6-7m e 12-13m), errore presente anche nelle sessioni 2025 e 2026. Si mantiene 12-13m = set standard per una racchetta; 6-7m è il mezzo set da ibrido. DA CHIARIRE IN COMMISSIONE. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Media",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 201,
@@ -3018,8 +3220,9 @@
       },
       "risposta": "A",
       "motivazione": "Freddo: le corde perdono MINORE tensione.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 202,
@@ -3034,7 +3237,8 @@
       "risposta": "C",
       "motivazione": "Per la POTENZA: orizzontale medio-morbida a tensione inferiore = piatto meno rigido = maggiore spinta (e verticali libere di muoversi). [Verificato: slide p.101 ('minore rigidezza del piatto -> maggiore spinta') + p.137, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 203,
@@ -3049,7 +3253,8 @@
       "risposta": "C",
       "motivazione": "Per il COMFORT: orizzontale medio-morbida a tensione inferiore = piatto meno rigido = maggiore spinta-comfort e minore shock. [Verificato: slide p.101, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 204,
@@ -3064,7 +3269,8 @@
       "risposta": "D",
       "motivazione": "Rigidezza dinamica del poliestere: 220-260g/mm (tabella corde) e 200-250g/m (scheda poliestere); scala rigidezze p.112: poliestere ~230-320g/mm. L'unica opzione che contiene questi valori è 200-280g/mm. [Verificato: slide p.49 doc 4_genitori_maestri + p.112 e p.130 doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 205,
@@ -3079,7 +3285,8 @@
       "risposta": "A",
       "motivazione": "Creep/fluage = plasticizzazione progressiva sotto carico costante.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 206,
@@ -3094,7 +3301,8 @@
       "risposta": "A",
       "motivazione": "Nell'ibrido i vantaggi di spin/scorrimento sono evidenti 'a patto di non salire troppo di tensione': sopra una certa tensione lo scorrimento laterale si limita (attrito) e prevale il controllo. [Verificato: slide p.137 (nota) + p.101, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 207,
@@ -3109,7 +3317,8 @@
       "risposta": "C",
       "motivazione": "Synt-gut vs multi: differenza di struttura (più complessa nel multi).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 208,
@@ -3122,9 +3331,10 @@
         "D": "una racchetta realizzata con la combinazione di carbonio e alluminio incollati strutturalmente"
       },
       "risposta": "D",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Carbon-fused ufficiale: carbonio + alluminio incollati strutturalmente. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 209,
@@ -3139,7 +3349,8 @@
       "risposta": "C",
       "motivazione": "Amatoriale con mono 1,30: lo indirizzo verso una corda più morbida/permissiva.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 210,
@@ -3151,10 +3362,11 @@
         "C": "non possiamo tendere le corde verticali più delle corde orizzontali",
         "D": "nessuna delle precedenti"
       },
-      "risposta": "D",
-      "motivazione": "Si può differenziare liberamente -> 'nessuna delle precedenti'.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "risposta": "B",
+      "motivazione": "Speculare a N.6: massimo 2kg di differenza fra orizzontali e verticali. [Fonte: risposte definitive commissione. Precedente in banca dati: D]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 211,
@@ -3169,7 +3381,8 @@
       "risposta": "D",
       "motivazione": "Palla yellow (standard) ~56-58g.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 212,
@@ -3184,7 +3397,8 @@
       "risposta": "A",
       "motivazione": "Slide 'LA PALLA RED - DEP': 'Coefficiente di restituzione COR 33-35-41% - ±40%' (rimbalza dai 35-41cm da 100cm). L'opzione A (35-41%, ~40%) e' quella corrispondente alla red-foam/red. [Verificato: slide 22, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 213,
@@ -3199,7 +3413,8 @@
       "risposta": "C",
       "motivazione": "Pulizia macchina a cadenza regolare per la massima funzionalità.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 214,
@@ -3214,7 +3429,8 @@
       "risposta": "B",
       "motivazione": "Potenza (ibrido): MASSIMIZZARE lo spostamento delle corde (basso attrito).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 215,
@@ -3229,7 +3445,8 @@
       "risposta": "D",
       "motivazione": "Umidità crescente: kevlar < poliestere < multi/syntgut < budello.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 216,
@@ -3244,7 +3461,8 @@
       "risposta": "B",
       "motivazione": "'22-24' = V22/O24: installo 22 verticali e 24 orizzontali (eseguo come richiesto). [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 217,
@@ -3259,7 +3477,8 @@
       "risposta": "A",
       "motivazione": "Differenziare i calibri massimizza lo snapback: potenza e rotazioni.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 218,
@@ -3274,7 +3493,8 @@
       "risposta": "C",
       "motivazione": "Sì, il budello risente in maniera sensibile dell'umidità.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 219,
@@ -3289,7 +3509,8 @@
       "risposta": "B",
       "motivazione": "'22-23' = V22/O23: installo 22 verticali e 23 orizzontali. [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 220,
@@ -3304,7 +3525,8 @@
       "risposta": "C",
       "motivazione": "Umidità decrescente: budello > multi/syntgut > poliestere > kevlar.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 221,
@@ -3318,8 +3540,9 @@
       },
       "risposta": "A",
       "motivazione": "Passacorde larghi = più movimento = maggiore impegno dinamico -> rotture premature.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 222,
@@ -3334,7 +3557,8 @@
       "risposta": "A",
       "motivazione": "Più lunga (stesso peso) = più potente e stabile, se la si muove bene.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 223,
@@ -3349,7 +3573,8 @@
       "risposta": "C",
       "motivazione": "La palla disperde la maggior parte dell'energia (isteresi).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 224,
@@ -3364,7 +3589,8 @@
       "risposta": "A",
       "motivazione": "'Passare le corde fra le dita e piegarle può dire molto sul comportamento di una corda in campo una volta montata': il test tattile degli attriti è previsto dal manuale. [Verificato: slide p.148 (banner) + p.140, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 225,
@@ -3377,9 +3603,10 @@
         "D": "Di adottare una racchetta molto flessibile con piatto 90-95 e pattern 18x20"
       },
       "risposta": "A",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Dolori alla spalla: racchetta con MAGGIORE propensione alla spinta (meno lavoro muscolare per generare potenza). [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 226,
@@ -3393,8 +3620,9 @@
       },
       "risposta": "A",
       "motivazione": "Ibrido sagomato su tondo: per potenza percepita e presa rotazioni.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 227,
@@ -3409,7 +3637,8 @@
       "risposta": "A",
       "motivazione": "Budello: 'conveniente per chi rompe poco e desidera potenza e comfort', massima resa in comfort e durata dinamica media maggiore in assoluto. [Verificato: slide p.117-119, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 228,
@@ -3424,7 +3653,8 @@
       "risposta": "B",
       "motivazione": "Gomito: peso intermedio, corde a bassa rigidezza dinamica, tensioni basse.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 229,
@@ -3439,7 +3669,8 @@
       "risposta": "A",
       "motivazione": "Profilo 18mm = racchetta morbida-flessibile orientata al controllo/sensibilità.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 230,
@@ -3453,8 +3684,9 @@
       },
       "risposta": "D",
       "motivazione": "Crescente: legno<acciaio<fibra di vetro<kevlar<carbonio basso modulo<alto modulo.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 231,
@@ -3469,7 +3701,8 @@
       "risposta": "B",
       "motivazione": "Più profondità senza cambiare corda: abbassare la tensione di 1-2kg.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 232,
@@ -3484,7 +3717,8 @@
       "risposta": "C",
       "motivazione": "Prima soluzione meccanica: assestare/raddrizzare manualmente le corde sul piatto ('le corde mano a mano devono essere assestate e raddrizzate'; 'raddrizzare le corde è fondamentale'). [Verificato: slide p.26 e p.32, doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 233,
@@ -3499,7 +3733,8 @@
       "risposta": "A",
       "motivazione": "Tempi di produzione più brevi: poliestere - monofilamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 234,
@@ -3514,7 +3749,8 @@
       "risposta": "B",
       "motivazione": "Basso attrito = favorisce lo spostamento: potenza percepita, comfort, spin.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 235,
@@ -3529,7 +3765,8 @@
       "risposta": "A",
       "motivazione": "Sì, la junior trasmette più shock per il peso limitato del telaio.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 236,
@@ -3544,7 +3781,8 @@
       "risposta": "A",
       "motivazione": "Maggiore tensione verticali: abbassa l'attrito, incrementa snapback -> rotazioni. [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 237,
@@ -3559,7 +3797,8 @@
       "risposta": "D",
       "motivazione": "L'ibrido tradizionale del manuale accoppia budello/syntgut: mezza matassa di budello su synthetic gut a tensioni medie mantiene resa del budello con costo ridotto (budello 'costo elevato', conveniente se ottimizzato). [Verificato: slide p.137 e p.117-118, doc 1_fisica_attrezzi - verifica per principio, vedi report]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 238,
@@ -3574,7 +3813,8 @@
       "risposta": "A",
       "motivazione": "Alto attrito = non favorisce lo spostamento: controllo e compattezza.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 239,
@@ -3589,7 +3829,8 @@
       "risposta": "A",
       "motivazione": "Tensione errata di +2kg: rifaccio l'incordatura (se ho la corda).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 240,
@@ -3604,7 +3845,8 @@
       "risposta": "B",
       "motivazione": "'22-23' = V22/O23: installo 22 verticali e 23 orizzontali. [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 241,
@@ -3619,7 +3861,8 @@
       "risposta": "D",
       "motivazione": "Prima soluzione per lo spostamento delle corde multi: string-pad/string savers nella zona d'impatto ('consentono di bloccare lo spostamento delle corde e tenerle fisse'). [Verificato: slide p.127, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 242,
@@ -3634,7 +3877,8 @@
       "risposta": "A",
       "motivazione": "Asciugatura logo: agito in aria e tampono con carta assorbente.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 243,
@@ -3649,7 +3893,8 @@
       "risposta": "A",
       "motivazione": "Telaio XL: 28\" - 71,0cm.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 244,
@@ -3662,9 +3907,10 @@
         "D": "Si soprattutto se minimizza lo spostamento laterale del filamento"
       },
       "risposta": "A",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "La corda sagomata favorisce le rotazioni perché morde di più la palla: frizione palla/corda. [Fonte: risposte definitive commissione. Precedente in banca dati: C]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 245,
@@ -3678,8 +3924,9 @@
       },
       "risposta": "D",
       "motivazione": "Caldo: cala la rigidezza e aumenta la perdita di tensione.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 246,
@@ -3694,7 +3941,8 @@
       "risposta": "C",
       "motivazione": "Problemi al polso = shock da impatto e stabilita': telaio leggero -> maggiore shock -> rischio polso; il bilanciamento incide sui 'potenziali danni a carico del polso'; peso intermedio con bilanciamento arretrato (al manico) e ottima stabilita'. [Verificato: slide p.28-30, doc 4_genitori_maestri + p.44 e p.48 doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 247,
@@ -3709,7 +3957,8 @@
       "risposta": "B",
       "motivazione": "Ibrido mono-multi per comfort: tensioni medio-basse (spostamento/dinamica).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 248,
@@ -3722,9 +3971,10 @@
         "D": "nessuna delle precedenti"
       },
       "risposta": "D",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Nessuna delle precedenti: la commissione non avvalla né l'incordatura di sacrificio né lo sconto di 2-3kg. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 249,
@@ -3738,8 +3988,9 @@
       },
       "risposta": "A",
       "motivazione": "Telai anni 70-80: dimensione - aerodinamica - rigidità.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 250,
@@ -3754,7 +4005,8 @@
       "risposta": "C",
       "motivazione": "Grommet = sistema dei passacorde perimetrali.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 251,
@@ -3769,7 +4021,8 @@
       "risposta": "B",
       "motivazione": "'22-24' = V più bassa/O più alta -> controllo sulle giocate piatte. [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 252,
@@ -3784,7 +4037,8 @@
       "risposta": "D",
       "motivazione": "Nello schema delle parti della racchetta il CUORE (heart) e' la zona centrale della racchetta, fra ponte e steli. [Verificato: slide p.56, doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 253,
@@ -3799,7 +4053,8 @@
       "risposta": "C",
       "motivazione": "Problemi al polso correlati allo shock da impatto: telaio leggero -> maggiore shock da impatto -> maggiore rischio per gomito e polso; il bilanciamento incide su 'potenziali danni a carico del polso'. [Verificato: slide p.28-29 e p.35, doc 4_genitori_maestri + p.44 doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 254,
@@ -3814,7 +4069,8 @@
       "risposta": "C",
       "motivazione": "Racchetta fissata in modo omogeneo, senza forzare/deformare.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 255,
@@ -3829,7 +4085,8 @@
       "risposta": "C",
       "motivazione": "Racchetta posizionata convenzionalmente con il logo verso l'alto.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 256,
@@ -3844,7 +4101,8 @@
       "risposta": "D",
       "motivazione": "Maggiore tensione verticali (+1/2kg): potenza percepita e rotazioni. [Verificato: coerente con la catena fisica confermata su differenziazione tensioni]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 257,
@@ -3859,7 +4117,8 @@
       "risposta": "D",
       "motivazione": "Rigidezza statica poliestere rigido ~0,8-1,2kg/mm. [Verificato: tabella diretta nel manuale 1 - rigidezza statica poliestere per tipologia]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 258,
@@ -3874,7 +4133,8 @@
       "risposta": "B",
       "motivazione": "16x16: 16 orizzontali (pari) -> 1ª e ultima weaving contrapposto. [Verificato su slide 49/52 del corso Procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 259,
@@ -3889,7 +4149,8 @@
       "risposta": "C",
       "motivazione": "Diametro maggiore sulla verticale (main più grosse) = maggiore durata: i calibri grossi sono associati a 'controllo e durata meccanica'. [Verificato: slide p.144, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 260,
@@ -3903,8 +4164,9 @@
       },
       "risposta": "A",
       "motivazione": "Nodo 20% a 20kg: sovratensiona 24 e NON ritorna (resta sul nodo).",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 261,
@@ -3919,7 +4181,8 @@
       "risposta": "A",
       "motivazione": "La sagomatura aumenta gli attriti fra le corde (le sezioni sagomate scorrono meno): meno scorrimento = minore percezione di comfort (il basso attrito dà 'percezione di comfort elevata'). [Verificato: slide p.140 e p.145, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 262,
@@ -3931,10 +4194,11 @@
         "C": "ad avere maggiore potenza percepita e presa di rotazioni",
         "D": "a nulla"
       },
-      "risposta": "C",
-      "motivazione": "Verticali poly sottili 1,20 (potenza e facilità di rotazioni) con orizzontali 1,25: verticali libere di muoversi e ritornare = maggiore potenza percepita e presa di rotazioni. [Verificato: slide p.144 e p.149, doc 1_fisica_attrezzi]",
+      "risposta": "A",
+      "motivazione": "Verticali sottili 1,20 + orizzontali grosse 1,25 = maggiore CONTROLLO. Speculare a N.322. [Fonte: risposte definitive commissione. Precedente in banca dati: C]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 263,
@@ -3949,7 +4213,8 @@
       "risposta": "B",
       "motivazione": "Racchetta rigida = più potente (il fusto flette meno, disperde meno energia).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 264,
@@ -3964,7 +4229,8 @@
       "risposta": "D",
       "motivazione": "La palla più rigida trasmette maggiore shock all'impatto: la yellow è la più rigida (1,10-1,40 kg/mm) e con una junior in alluminio leggera (elastica, maggiore shock da impatto) trasmette più vibrazioni. [Verificato: slide p.23 e p.19, doc 1_fisica_attrezzi + p.28 doc 4_genitori_maestri]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 265,
@@ -3979,7 +4245,8 @@
       "risposta": "C",
       "motivazione": "Anche con sistemi anti-vibrazione restano importanti corda e tensione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 266,
@@ -3994,7 +4261,8 @@
       "risposta": "B",
       "motivazione": "Corda più tesa = suono più acuto (frequenza maggiore).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 267,
@@ -4009,7 +4277,8 @@
       "risposta": "A",
       "motivazione": "16x19 ponte 3 archetti a 2 nodi: necessario pattern ATW. [Verificato su slide 49/52 del corso Procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 268,
@@ -4024,7 +4293,8 @@
       "risposta": "B",
       "motivazione": "Over clamping = ammaccatura della corda da pinzaggio eccessivo.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 269,
@@ -4039,7 +4309,8 @@
       "risposta": "D",
       "motivazione": "Orizzontali più tese (+1/2kg) = piatto più rigido e snap-back limitato = maggiore rigidezza -> maggiore controllo (sulle giocate piatte). [Verificato: slide p.101 ('maggiore rigidezza del piatto -> maggiore controllo'), doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 270,
@@ -4054,7 +4325,8 @@
       "risposta": "C",
       "motivazione": "Calibrazione a ogni spostamento, mese/cadenza regolare, variazione di temperatura.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 271,
@@ -4067,9 +4339,10 @@
         "D": "0,8-1,2kg/mm"
       },
       "risposta": "B",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Rigidezza statica ufficiale del poliestere super-soft: 0,4-0,6 kg/mm. [Fonte: risposte definitive commissione. Precedente in banca dati: A]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 272,
@@ -4082,9 +4355,10 @@
         "D": "nessuna delle precedenti"
       },
       "risposta": "B",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Calibro maggiore sulle ORIZZONTALI NON favorisce lo spostamento della verticale. Speculare a N.28. [Fonte: risposte definitive commissione. Precedente in banca dati: A]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 273,
@@ -4097,9 +4371,10 @@
         "D": "295-305g"
       },
       "risposta": "A",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Passaggio junior -> standard a 11-12 anni: 265-275g. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 274,
@@ -4114,7 +4389,8 @@
       "risposta": "A",
       "motivazione": "Double-pull = trazione di due corde simultaneamente (da evitare).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 275,
@@ -4129,7 +4405,8 @@
       "risposta": "A",
       "motivazione": "'24-22' = V più alta -> potenza percepita e presa rotazioni. [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 276,
@@ -4144,7 +4421,8 @@
       "risposta": "C",
       "motivazione": "Per il CONTROLLO: orizzontale medio-rigida a tensione pari/superiore = piatto più rigido = maggiore controllo. [Verificato: slide p.101, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 277,
@@ -4159,7 +4437,8 @@
       "risposta": "A",
       "motivazione": "Sì, la differenziazione delle tensioni può incrementare il comfort. [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 278,
@@ -4174,7 +4453,8 @@
       "risposta": "B",
       "motivazione": "La massa è positiva: elemento stabilizzante -> protezione del braccio.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 279,
@@ -4189,7 +4469,8 @@
       "risposta": "C",
       "motivazione": "Rigidezza statica = rigidezza all'allungamento (carico/deformazione).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 280,
@@ -4204,7 +4485,8 @@
       "risposta": "A",
       "motivazione": "Materiale del monofilamento: poliestere - co-poliestere.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 281,
@@ -4219,7 +4501,8 @@
       "risposta": "A",
       "motivazione": "Poliestere: elevate caratteristiche plastiche-duttili, limitate elastiche.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 282,
@@ -4234,7 +4517,8 @@
       "risposta": "A",
       "motivazione": "Multifilamento: elevato assorbimento shock ed elevata elasticità.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 283,
@@ -4249,7 +4533,8 @@
       "risposta": "A",
       "motivazione": "Corda più grossa = suono meno acuto (frequenza minore).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 284,
@@ -4264,7 +4549,8 @@
       "risposta": "D",
       "motivazione": "L'attrito corda-palla della sagomatura NON è determinante in assoluto per le rotazioni: 'conta come le corde si spostano reciprocamente' (snap-back, attrito fra le corde). [Verificato: slide p.145 e p.140, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 285,
@@ -4278,8 +4564,9 @@
       },
       "risposta": "A",
       "motivazione": "Multi: uscita più progressiva e suono ovattato -> sensazione di minore potenza.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 286,
@@ -4294,7 +4581,8 @@
       "risposta": "B",
       "motivazione": "Più rigida staticamente: kevlar.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 287,
@@ -4309,7 +4597,8 @@
       "risposta": "C",
       "motivazione": "Matassina/set di corda: circa 12-13m.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 288,
@@ -4324,7 +4613,8 @@
       "risposta": "B",
       "motivazione": "Materiale del synt-gut: nylon - poliammide.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 289,
@@ -4339,7 +4629,8 @@
       "risposta": "C",
       "motivazione": "Comfort economico: synthetic-gut 1,25-1,30mm a bassa tensione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 290,
@@ -4354,7 +4645,8 @@
       "risposta": "A",
       "motivazione": "'23-22' = V23/O22: installo 23 verticali e 22 orizzontali. [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 291,
@@ -4369,7 +4661,8 @@
       "risposta": "A",
       "motivazione": "Diametro maggiore = gauge minore: il 15.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 292,
@@ -4382,9 +4675,10 @@
         "D": "aiuta a migliorare il controllo assoluto sulle giocate piatte"
       },
       "risposta": "D",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Calibro maggiore sulle orizzontali = migliora il controllo assoluto sulle giocate piatte. Coerente con N.33, N.182, N.333. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 293,
@@ -4399,7 +4693,8 @@
       "risposta": "C",
       "motivazione": "Tipi di perdita: statica e dinamica.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 294,
@@ -4414,7 +4709,8 @@
       "risposta": "C",
       "motivazione": "La perdita statica dipende dal materiale (plasticizzazione-creep), dalle condizioni ambientali ('le condizioni ambientali possono incidere in modo apprezzabile sulla resa delle corde') e dalla tecnica ('può essere limitata grazie alle procedure di corretta incordatura'). [Verificato: slide p.153-154 doc 1_fisica_attrezzi + p.12 doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 295,
@@ -4429,7 +4725,8 @@
       "risposta": "D",
       "motivazione": "Perdita dinamica: meteo + materiale + tecnica + intensità di gioco/sollecitazioni.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 296,
@@ -4443,8 +4740,9 @@
       },
       "risposta": "A",
       "motivazione": "Caldo (35-40°C): si tende a salire di tensione 1-2kg (compenso l'ammorbidimento).",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 297,
@@ -4458,8 +4756,9 @@
       },
       "risposta": "B",
       "motivazione": "Freddo (0-5°C): si tende a scendere di tensione 1-2kg (compenso l'irrigidimento).",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 298,
@@ -4474,7 +4773,8 @@
       "risposta": "A",
       "motivazione": "La rigidezza della pallina può influire su mano-polso-gomito.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 299,
@@ -4489,7 +4789,8 @@
       "risposta": "D",
       "motivazione": "Incordo 1-2 telai a tensioni differenti di 1-2kg, testo, poi decido.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 300,
@@ -4504,7 +4805,8 @@
       "risposta": "B",
       "motivazione": "Rottura ripetuta sul passacorde: controllo i grommet e verifico che non incidano.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 301,
@@ -4519,7 +4821,8 @@
       "risposta": "D",
       "motivazione": "Errore con la starting clamp: può causare rottura precoce se schiaccia/in punti sensibili.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 302,
@@ -4534,7 +4837,8 @@
       "risposta": "D",
       "motivazione": "PAD protegge il telaio, SPACER sposta il contatto: entrambi nel kit (tutte corrette).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 303,
@@ -4549,7 +4853,8 @@
       "risposta": "B",
       "motivazione": "Tutte le corde risentono della temperatura: col caldo cala la rigidezza.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 304,
@@ -4564,7 +4869,8 @@
       "risposta": "D",
       "motivazione": "Logica procedurale di massima consistenza: 'due racchette incordate alla stessa tensione con la stessa corda devono restituire il medesimo risultato' - gli accessori/procedure si usano o sempre o mai. [Verificato: slide p.70, doc 2_macchine_attrezzature - verifica per principio, vedi report]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 305,
@@ -4579,7 +4885,8 @@
       "risposta": "B",
       "motivazione": "Trap-door = finestrella apribile sul tappo della racchetta.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 306,
@@ -4594,7 +4901,8 @@
       "risposta": "A",
       "motivazione": "Epitrocleite ('golf elbow') -> dritto e servizio.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 307,
@@ -4609,7 +4917,8 @@
       "risposta": "B",
       "motivazione": "'L'IBRIDO PUO' ESSERE LA CORDA DI TRANSIZIONE' nello sviluppo tecnico dei giovani: progressione multi/syntgut -> ibrido -> mono soft -> mono. [Verificato: slide p.138, doc 1_fisica_attrezzi + p.45 doc 4_genitori_maestri]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 308,
@@ -4623,8 +4932,9 @@
       },
       "risposta": "C",
       "motivazione": "Sagomato su tondo: maggiore rigidezza verticale, minimi attriti -> snapback.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 309,
@@ -4639,7 +4949,8 @@
       "risposta": "B",
       "motivazione": "320g meno stabile di 330g (più massa = più stabilità).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 310,
@@ -4652,9 +4963,10 @@
         "D": "è indifferente"
       },
       "risposta": "B",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Pattern 14x16 con ponte a 3 archetti e incordatura a 2 nodi: NON è necessario il pattern ATW. [Fonte: risposte definitive commissione. Precedente in banca dati: A]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 311,
@@ -4669,7 +4981,8 @@
       "risposta": "C",
       "motivazione": "Telaio con scarso comfort: multi/syntgut/poliestere soft (corde morbide).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 312,
@@ -4684,7 +4997,8 @@
       "risposta": "C",
       "motivazione": "Mis-pattern = errore di esecuzione del pattern.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 313,
@@ -4699,7 +5013,8 @@
       "risposta": "D",
       "motivazione": "Fretta: il più rapido possibile NEL RISPETTO delle procedure (mai 2+ corde insieme).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 314,
@@ -4714,7 +5029,8 @@
       "risposta": "A",
       "motivazione": "Racchetta sul piatto: logo verso l'alto.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 315,
@@ -4729,7 +5045,8 @@
       "risposta": "B",
       "motivazione": "No: il 2 nodi non consente di differenziare le tensioni in modo logico. [Verificato: coerente con la catena fisica confermata su differenziazione tensioni]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 316,
@@ -4744,7 +5061,8 @@
       "risposta": "B",
       "motivazione": "Racchetta simmetrica rispetto al centro, controllando torri e braccetti.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 317,
@@ -4758,8 +5076,9 @@
       },
       "risposta": "B",
       "motivazione": "Due telai per le ore successive: parti dalla più tesa (più tempo per assestarsi).",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 318,
@@ -4774,7 +5093,8 @@
       "risposta": "B",
       "motivazione": "Ibrido mono-multi su junior: tensioni medio-basse (16-18-20kg) per minimo shock.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 319,
@@ -4789,7 +5109,8 @@
       "risposta": "A",
       "motivazione": "Manico L2 (4 1/4\") = ~10,7cm.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 320,
@@ -4804,7 +5125,8 @@
       "risposta": "D",
       "motivazione": "'22-24' è incordabile (tensioni differenziate possibili) -> nessuna delle precedenti. [Verificato: slide 32 corso Macchine conferma notazione V-Orizzontali; coerenza fisica interna V>O=potenza/rotazioni, V<O=controllo]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 321,
@@ -4819,7 +5141,8 @@
       "risposta": "D",
       "motivazione": "Sì, il suono all'impatto incide sulla percezione della potenza.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 322,
@@ -4831,10 +5154,11 @@
         "C": "ad avere maggiore potenza percepita e presa di rotazioni",
         "D": "a nulla"
       },
-      "risposta": "B",
-      "motivazione": "Verticali poly più spesse = maggiore durata (calibri grossi -> 'controllo e durata meccanica'). [Verificato: slide p.144, doc 1_fisica_attrezzi]",
+      "risposta": "C",
+      "motivazione": "Verticali più spesse + orizzontali più sottili = potenza percepita e presa di rotazioni. Speculare a N.262. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 323,
@@ -4849,7 +5173,8 @@
       "risposta": "B",
       "motivazione": "Ibrido: corde scelte in base all'obiettivo (potenza vs controllo).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 324,
@@ -4864,7 +5189,8 @@
       "risposta": "C",
       "motivazione": "String-savers = piccoli pad fra le corde per limitare lo spostamento/allungare la vita.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 325,
@@ -4879,7 +5205,8 @@
       "risposta": "A",
       "motivazione": "'Gli string savers consentono di bloccare lo spostamento delle corde e tenerle fisse nella loro posizione' (tipico delle incordature syntgut/multi che si spostano). [Verificato: slide p.127, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 326,
@@ -4894,7 +5221,8 @@
       "risposta": "B",
       "motivazione": "Caldo: le corde perdono MAGGIORE tensione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 327,
@@ -4909,7 +5237,8 @@
       "risposta": "C",
       "motivazione": "Ultimo junior prima dello standard: 26\" - 66,1cm.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 328,
@@ -4924,7 +5253,8 @@
       "risposta": "B",
       "motivazione": "Richiesta 26kg: chiedo informazioni e capisco il livello prima di rispondere.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 329,
@@ -4938,8 +5268,9 @@
       },
       "risposta": "C",
       "motivazione": "Ghosting = sbiancatura/segno della corda multifilamento dovuto alla presa della pinza.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 330,
@@ -4954,7 +5285,8 @@
       "risposta": "C",
       "motivazione": "La meno comfortevole: kevlar.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 331,
@@ -4969,7 +5301,8 @@
       "risposta": "B",
       "motivazione": "Tensione scelta per deformare il filamento e attivarne la risposta.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 332,
@@ -4984,7 +5317,8 @@
       "risposta": "D",
       "motivazione": "Racchetta flessibile = meno potente (il fusto flette e disperde energia).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 333,
@@ -4997,9 +5331,10 @@
         "D": "aiuta a migliorare il controllo assoluto sulle giocate piatte"
       },
       "risposta": "D",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Come N.292: calibro maggiore sulle orizzontali = controllo sulle giocate piatte. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 334,
@@ -5012,9 +5347,10 @@
         "D": "non presenta problemi corfrelabili con l'attrezzatura utilizzata"
       },
       "risposta": "C",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Problemi alla spalla correlati allo SHOCK DA IMPATTO. Risposta ufficiale; da memorizzare insieme a N.89 e N.225. [Fonte: risposte definitive commissione. Precedente in banca dati: A]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 335,
@@ -5028,8 +5364,9 @@
       },
       "risposta": "C",
       "motivazione": "Gauge 16 ~1,27-1,32mm (più grosso del 17 e del 18).",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 336,
@@ -5044,7 +5381,8 @@
       "risposta": "B",
       "motivazione": "Manico L3 (4 3/8\") = ~11,0cm. [Verificato: 4 3/8in x 2.54 = 11.11cm, piu vicino a 11,0cm che 11,3cm]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 337,
@@ -5059,7 +5397,8 @@
       "risposta": "C",
       "motivazione": "Per le ROTAZIONI: orizzontale a tensione inferiore alla verticale = verticali libere di muoversi e ritornare (snap-back) = presa di rotazioni. [Verificato: slide p.101, p.140 e p.149-150, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 338,
@@ -5074,7 +5413,8 @@
       "risposta": "A",
       "motivazione": "Maggiore tensione sulle verticali (orizzontali relativamente meno tese) = verticali che si muovono e ritornano con più energia = massimizzazione dello snap-back -> potenza e rotazioni. [Verificato: slide p.149-152 e p.101, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 339,
@@ -5089,7 +5429,8 @@
       "risposta": "C",
       "motivazione": "Cliente durante l'incordatura: chiedo se può attendere il completamento del telaio.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 340,
@@ -5104,7 +5445,8 @@
       "risposta": "A",
       "motivazione": "Rigidezza dinamica budello ~80-120g/m (bassa).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 341,
@@ -5117,9 +5459,10 @@
         "D": "Rimuovo le corde, la incordo e la consegno senza dire nulla al cliente"
       },
       "risposta": "A",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Racchetta crepata: la si lascia com'è, non si incorda e si avverte il cliente. [Fonte: risposte definitive commissione. Precedente in banca dati: B]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 342,
@@ -5134,7 +5477,8 @@
       "risposta": "C",
       "motivazione": "Pattern molto largo = favorisce il topspin (maggiore entrata della palla).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 343,
@@ -5149,7 +5493,8 @@
       "risposta": "A",
       "motivazione": "Sì, è possibile applicare il pre-stretch a una corda multifilamento.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 344,
@@ -5164,7 +5509,8 @@
       "risposta": "A",
       "motivazione": "Tensione scelta su capacità tecniche/fisiche, attrezzo e corda (attivazione della corda).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 345,
@@ -5179,7 +5525,8 @@
       "risposta": "D",
       "motivazione": "Slide 'RIGIDEZZA DELLE PALLINE': 'LA PALLA PIU RIGIDA TRASMETTE MAGGIORE SHOCK ALL'IMPATTO... ATTENZIONE: LE PALLE PIENE DI TIPO TRAINING (da allenamento e da macchina lanciapalle) POSSIEDONO UNA RIGIDEZZA MAGGIORE DI QUELLE STANDARD E SONO LE PIU PERICOLOSE IN ASSOLUTO'. Yellow e' la piu' rigida (1.10-1.40 kg/mm) e la versione piena/no-pressure ancora di piu' -> D. [Verificato: slide 23, doc fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 346,
@@ -5194,7 +5541,8 @@
       "risposta": "B",
       "motivazione": "Tondo su sagomato: l'orizzontale sagomata ha maggiore attrito reciproco (le sezioni sagomate scorrono meno) e NON favorisce lo spostamento della verticale. [Verificato: slide p.145 e p.140, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 347,
@@ -5209,7 +5557,8 @@
       "risposta": "C",
       "motivazione": "Weaving one-ahead = passaggio della corda successiva a quella in trazione.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 348,
@@ -5224,7 +5573,8 @@
       "risposta": "C",
       "motivazione": "Gomito: corde nylon-poliammide-poliuretano (multifilamento, morbide).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 349,
@@ -5239,7 +5589,8 @@
       "risposta": "D",
       "motivazione": "Secondo la tabella del manuale il coefficiente di restituzione (rilascio di energia) è: budello 95% > SYNTGUT 92% > multifilo 90% > mono 85% > composite 80%. Fra le opzioni la più 'potente' è la synthetic gut (92%), non il multifilamento (90%). [Verificato: slide p.105 e p.116 doc 1_fisica_attrezzi + p.46 doc 4_genitori_maestri; cfr. p.117 'budello COR=95% corda più potente in assoluto']",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 350,
@@ -5254,7 +5605,8 @@
       "risposta": "B",
       "motivazione": "95\"/22mm 18x20 (più fitto) vs 16x18: meno potente, maggiore controllo.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 351,
@@ -5269,7 +5621,8 @@
       "risposta": "B",
       "motivazione": "CORRETTO (slide 49): ponte 3 archetti + pattern 18x -> STANDARD, non serve ATW.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 352,
@@ -5282,9 +5635,10 @@
         "D": "in modo non apprezzabile se il telaio è fissato sul piatto in modo corretto"
       },
       "risposta": "D",
-      "motivazione": "Risposta aggiornata il 2026-07-09 in base a sessione di studio in presenza (gruppo). Confidenza impostata su 'Media' in attesa di verifica su slide del manuale corso; la motivazione precedente non è più valida per questa risposta.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "motivazione": "Con il telaio fissato correttamente sul piatto la deformazione NON è apprezzabile. [Fonte: risposte definitive commissione. Precedente in banca dati: C]",
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 353,
@@ -5299,7 +5653,8 @@
       "risposta": "A",
       "motivazione": "CORRETTO (slide 49): ponte 4 archetti + pattern 18x -> serve ATW.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 354,
@@ -5313,8 +5668,9 @@
       },
       "risposta": "A",
       "motivazione": "Sì, il budello ha un suono più morbido/sordo rispetto al multifilamento.",
-      "confidenza": "Media",
-      "stato": "Risolta"
+      "confidenza": "Alta",
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 355,
@@ -5329,7 +5685,8 @@
       "risposta": "B",
       "motivazione": "Verticali dal centro per minimizzare la deformazione e massimizzare la resa.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 356,
@@ -5344,7 +5701,8 @@
       "risposta": "A",
       "motivazione": "Più soggetti a deformazione: i telai flessibili e sottili.",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 357,
@@ -5359,7 +5717,8 @@
       "risposta": "A",
       "motivazione": "Rigidezza dinamica = rigidezza all'impatto (sollecitazione veloce).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 358,
@@ -5374,7 +5733,8 @@
       "risposta": "A",
       "motivazione": "Si': i telai junior con ponte a 3 archetti e verticali della famiglia pari richiedono proprio pattern ATW; l'ATW e' una tecnica applicabile anche ai telai junior. [Verificato: slide p.49-50, doc 3_procedure]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 359,
@@ -5389,7 +5749,8 @@
       "risposta": "A",
       "motivazione": "Diablo = elemento che riduce l'angolo di trazione (allinea con la cella di carico).",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     },
     {
       "n": 360,
@@ -5404,7 +5765,8 @@
       "risposta": "C",
       "motivazione": "Perdite statiche: 15-20% immediata (5 secondi) e 15-25% entro 5 minuti: l'opzione coerente con i valori del manuale è 15-20%. [Verificato: slide p.154, doc 1_fisica_attrezzi - vedi nota edge case nel report]",
       "confidenza": "Alta",
-      "stato": "Risolta"
+      "stato": "Risolta",
+      "fonte": "Commissione (risposte definitive esame tecnico)"
     }
   ]
 }
