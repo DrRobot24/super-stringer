@@ -46,8 +46,8 @@ I moduli dicono *da dove viene* una domanda; la ricerca dice *di cosa parla*. So
 Le domande sono in `data.json`, caricato via `fetch`: aprire `index.html` direttamente dal filesystem può fallire su alcuni browser. Conviene servire con un piccolo server locale:
 
 ```bash
-git clone https://github.com/DrRobot24/quiz_incordatore_fitp.git
-cd quiz_incordatore_fitp
+git clone https://github.com/DrRobot24/super-stringer.git
+cd super-stringer
 npm run dev
 ```
 
@@ -68,7 +68,7 @@ Il progetto è un sito statico servito dalla root. `vercel.json` è configurato 
 ## Struttura del progetto
 
 ```
-quiz_incordatore_fitp/
+super-stringer/
 ├── index.html      schermate dell'app: configurazione, archivio, quiz, risultati
 ├── style.css       stile visivo (temi, sfondo, schede argomenti)
 ├── app.js          logica: generazione quiz pesata, timer, punteggio, ricerca, salvataggio progressi
