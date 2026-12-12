@@ -1,11 +1,18 @@
 import { Redis } from "@upstash/redis";
 
-// Upstash inietta KV_REST_API_URL / KV_REST_API_TOKEN (non i nomi UPSTASH_*),
-// quindi passo le var esplicite invece di Redis.fromEnv().
-const redis = new Redis({
-  url: process.env.KV_REST_API_URL,
-  token: process.env.KV_REST_API_TOKEN,
-});
+// L'integrazione Vercel di Upstash inietta KV_REST_API_URL / KV_REST_API_TOKEN;
+// i nomi UPSTASH_REDIS_REST_* valgono se il database e' collegato a mano.
+const REDIS_URL = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
+const REDIS_TOKEN = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
+const redis = REDIS_URL && REDIS_TOKEN ? new Redis({ url: REDIS_URL, token: REDIS_TOKEN }) : null;
+
+// Messaggio d'errore che dice il tipo di guasto senza esporre host o token.
+function describeError(err) {
+  const msg = String((err && err.message) || "");
+  if (/ENOTFOUND|EAI_AGAIN|fetch failed|ECONNREFUSED/i.test(msg)) return "database non raggiungibile";
+  if (/WRONGPASS|unauthori[sz]ed|invalid.*token|401/i.test(msg)) return "credenziali database non valide";
+  return "errore server";
+}
 
 // Codice sync: 2+ gruppi minuscoli separati da trattino, con cifre finali.
 // Es. "tennis-corda-4821". Blocca chiavi arbitrarie / injection.
@@ -65,6 +72,10 @@ function sanitizeProgress(data) {
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
 
+  if (!redis) {
+    return res.status(503).json({ error: "database non configurato" });
+  }
+
   try {
     if (req.method === "GET") {
       const code = String(req.query.code || "").trim();
@@ -100,6 +111,6 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: "metodo non consentito" });
   } catch (err) {
     console.error("progress api error", err);
-    return res.status(500).json({ error: "errore server" });
+    return res.status(500).json({ error: describeError(err) });
   }
 }
