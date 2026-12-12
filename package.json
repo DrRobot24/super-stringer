@@ -9,6 +9,7 @@
     "dev:api": "npx --yes vercel dev --listen 8000"
   },
   "dependencies": {
-    "@upstash/redis": "^1.38.0"
+    "@upstash/redis": "^1.38.0",
+    "@vercel/schedules": "^0.0.4"
   }
 }

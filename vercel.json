@@ -4,6 +4,25 @@
   "outputDirectory": ".",
   "cleanUrls": true,
   "rewrites": [
-    { "source": "/", "destination": "/index.html" }
-  ]
+    {
+      "source": "/",
+      "destination": "/index.html"
+    }
+  ],
+  "functions": {
+    "api/keepalive.js": {
+      "experimentalTriggers": [
+        {
+          "type": "schedule/v1beta"
+        }
+      ]
+    }
+  },
+  "schedules": {
+    "upstash-keepalive": {
+      "schedule": "0 6 * * *",
+      "timezone": "Europe/Rome",
+      "function": "api/keepalive"
+    }
+  }
 }
