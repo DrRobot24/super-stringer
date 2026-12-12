@@ -2,15 +2,15 @@
 
 Applicazione web statica per esercitarsi sulle domande dell'esame ufficiale FITP (Federazione Italiana Tennis e Padel) per la certificazione di **incordatore**.
 
-Contiene una banca di **360 domande** (sessione 2025), organizzate nei moduli ufficiali del corso:
+Contiene una banca di **360 domande** (versione 09/2026, vedi [AGGIORNAMENTO_09_2026.md](AGGIORNAMENTO_09_2026.md)), organizzate nei moduli ufficiali del corso:
 
 | Modulo | Argomento | Domande |
 | ------ | --------- | ------: |
-| 1 | Corde & Fisica delle corde | 116 |
-| 2 | Racchette & Fisica dell'attrezzo | 49 |
+| 1 | Corde & Fisica delle corde | 127 |
+| 2 | Racchette & Fisica dell'attrezzo | 48 |
 | 3 | Macchine & Attrezzi | 66 |
-| 4 | Procedure & Casi pratici | 108 |
-| 5 | Varie / Trasversali (storia, palline, consulenza al cliente…) | 21 |
+| 4 | Procedure & Casi pratici | 103 |
+| 5 | Varie / Trasversali (storia, palline, consulenza al cliente…) | 16 |
 
 Nessuna installazione, nessun account, nessun backend: è una pagina HTML che gira interamente nel browser.
 
@@ -32,7 +32,7 @@ Apri il quiz: https://drrobot24.github.io/quiz_incordatore_fitp/
 
 ### Archivio e ricerca
 
-I moduli dicono *da dove viene* una domanda; la ricerca dice *di cosa parla*. Sono due tagli diversi della stessa banca: «tensione» compare in 92 domande sparse su 4 moduli su 5, quindi il filtro per modulo da solo non basta per ripassare quel concetto.
+I moduli dicono *da dove viene* una domanda; la ricerca dice *di cosa parla*. Sono due tagli diversi della stessa banca: «tensione» compare in 101 domande sparse su 4 moduli su 5, quindi il filtro per modulo da solo non basta per ripassare quel concetto.
 
 - cerca in **testo della domanda, opzioni e motivazione** insieme
 - accenti indifferenti (`perche` trova `perché`), più parole in **AND**, match anche parziale
@@ -72,7 +72,7 @@ quiz_incordatore_fitp/
 ├── index.html      schermate dell'app: configurazione, archivio, quiz, risultati
 ├── style.css       stile visivo (temi, sfondo, schede argomenti)
 ├── app.js          logica: generazione quiz pesata, timer, punteggio, ricerca, salvataggio progressi
-├── data.json       le 360 domande (risposta, motivazione, argomento, confidenza, fonte, riferimento dispensa)
+├── data.json       le 360 domande (risposta, motivazione, argomento, confidenza, fonte, numero precedente)
 ├── api/
 │   └── progress.js funzione serverless per il sync dei progressi (Upstash Redis)
 ├── vercel.json     configurazione deploy statico su Vercel
@@ -81,37 +81,47 @@ quiz_incordatore_fitp/
 │   ├── 2_macchine_attrezzature.pdf
 │   ├── 3_procedure.pdf
 │   ├── 4_genitori_maestri.pdf
-│   ├── domande sessione fixed-2026.xlsx          banca domande di lavoro
+│   ├── federico genovese 09 2026.xlsx            fonte di data.json 4.0 (risposte in colonna C)
+│   ├── domande sessione fixed-2026.xlsx          banca di lavoro precedente (numerazione 3.0)
 │   └── tennis.webp                               immagine di sfondo
 └── README.md       questo file
 ```
 
 ## Formato dei dati
 
-Ogni domanda in `data.json` è un oggetto con questa struttura:
+`data.json` contiene `meta` (versione, data, fonte) e l'elenco `domande`. Ogni domanda è un oggetto con questa struttura:
 
 ```json
 {
-  "id": 1,
-  "topic": "1. Corde & Fisica corde",
-  "question": "Testo della domanda",
-  "options": { "A": "...", "B": "...", "C": "...", "D": "..." },
-  "answer": "D",
-  "explanation": "Motivazione della risposta corretta",
-  "confidence": "Alta",
-  "fonte": "Commissione (risposte definitive esame tecnico)",
-  "ref": { "pdf": "1_fisica_attrezzi.pdf", "label": "Fisica & attrezzi", "page": 101 }
+  "n": 31,
+  "argomento": "4. Procedure & Casi pratici",
+  "domanda": "Testo della domanda",
+  "opzioni": { "A": "...", "B": "...", "C": "...", "D": "..." },
+  "risposta": "B",
+  "motivazione": "Motivazione della risposta corretta",
+  "confidenza": "Alta",
+  "stato": "Risolta",
+  "fonte": "Excel 09/2026 (federico genovese), colonna C",
+  "n_precedente": 89
 }
 ```
 
-- `id` — numero univoco della domanda nella banca originale (mostrato come `N°` durante il quiz).
-- `confidence` — quanto la risposta è stata verificata rispetto alle dispense ufficiali: `Alta` = risposta allineata al file definitivo della commissione (359 domande), `Media` = da ricontrollare (1 domanda, la N.200, che nel file ufficiale riporta due crocette). Le domande `Media` compaiono più spesso nei quiz. Dalla versione `3.0-definitiva` il filtro "solo da rivedere" seleziona quindi una sola domanda: accanto a ogni opzione l'app mostra il numero di domande corrispondenti.
-- `fonte` — provenienza della risposta ufficiale. Campo puramente informativo: il motore del quiz non lo usa.
-- `ref` — riferimento alla dispensa: file `pdf` in `public/`, `label` mostrata all'utente e `page` di partenza. Su risposta errata il quiz apre `public/<pdf>#page=<page>`. Se assente, viene mostrato un rimando generico alle dispense.
+- `n` — numero della domanda nel file Excel 09/2026 (mostrato come `N°` durante il quiz).
+- `confidenza` — `Alta` = risposta della colonna C coerente con il resto della banca (346 domande); `Media` = risposta dubbia, da verificare (14 domande, elencate in [AGGIORNAMENTO_09_2026.md](AGGIORNAMENTO_09_2026.md)). Le domande `Media` compaiono più spesso nei quiz e si allenano da sole con il filtro "solo da rivedere".
+- `stato` — `Risolta` oppure `Da verificare` (le stesse 14). Campo informativo.
+- `fonte` — provenienza della risposta. Campo informativo: il motore del quiz non lo usa.
+- `n_precedente` — numero della stessa domanda nella versione 3.0-definitiva, presente sulle 312 domande rimaste uguali o quasi. L'app lo usa per rinumerare i progressi già salvati (vedi sotto). Manca sulle domande nuove o cambiate nel significato.
+- `ref` (opzionale) — riferimento alla dispensa: file `pdf` in `public/`, `label` e `page`. Su risposta errata il quiz apre `public/<pdf>#page=<page>`; se assente mostra un rimando generico alle dispense.
+
+L'app accetta anche il vecchio formato con campi in inglese (`id`, `topic`, `question`, `options`, `answer`, `explanation`, `confidence`).
+
+### Progressi e cambio di numerazione
+
+I progressi (`localStorage` e sync cloud) sono indicizzati per numero di domanda e portano il marcatore `bank` con la versione della numerazione. Al primo avvio con la banca 4.0, i progressi senza marcatore vengono rinumerati con `n_precedente`; lo storico delle domande nuove o cambiate si perde. I progressi cloud vengono rinumerati quando si carica il proprio codice sync. Anche `api/progress.js` conserva `bank`, altrimenti il client rinumererebbe una seconda volta progressi già convertiti.
 
 ## Avvertenze
 
-Progetto indipendente creato a scopo di studio personale. Le domande e le risposte sono state preparate a partire dal materiale didattico dei corsi ufficiali FITP e successivamente riallineate al file delle risposte definitive della commissione d'esame, ma **non sono un prodotto ufficiale** della Federazione Italiana Tennis e Padel. Prima dell'esame, verifica sempre le informazioni sulle dispense ufficiali del corso.
+Progetto indipendente creato a scopo di studio personale. Le domande e le risposte sono state preparate a partire dal materiale didattico dei corsi ufficiali FITP e successivamente riallineate al file delle risposte definitive della commissione d'esame e al file Excel 09/2026, ma **non sono un prodotto ufficiale** della Federazione Italiana Tennis e Padel. Prima dell'esame, verifica sempre le informazioni sulle dispense ufficiali del corso.
 
 ## Licenza
 

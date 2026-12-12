@@ -2,6 +2,8 @@
 
 **Data:** 07/09/2026 · **Fonte:** `risposte_definitive_esame_tecnico.xlsx` · **Versione data.json:** 3.0-definitiva
 
+> **Superato dalla versione 4.0** ([AGGIORNAMENTO_09_2026.md](AGGIORNAMENTO_09_2026.md)). I numeri in questo documento seguono la numerazione 3.0: il campo `n_precedente` di `data.json` dà la corrispondenza con i numeri attuali.
+
 ---
 
 ## 1. Esito del confronto

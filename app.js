@@ -2,6 +2,10 @@
   "use strict";
 
   const STORAGE_KEY = "incordatore_fitp_stats_v1";
+  // Versione della numerazione delle domande a cui si riferiscono gli id
+  // salvati nei progressi. Progressi senza questo marcatore usano la
+  // numerazione 3.0 e vengono rinumerati con il campo n_precedente di data.json.
+  const BANK_VERSION = "4.0-09-2026";
   const SYNC_CODE_KEY = "incordatore_fitp_sync_code";
   const API_URL = "/api/progress";
   const TOPIC_SHORT = {
@@ -13,6 +17,8 @@
   };
 
   let ALL_QUESTIONS = [];
+  // vecchio id (numerazione 3.0) -> nuovo id; riempito al caricamento di data.json
+  let RENUMBER = {};
   let stats = loadStats();
 
   let quiz = {
@@ -55,12 +61,45 @@
     window.scrollTo(0, 0);
   }
 
+  function emptyStats(){
+    return { perQuestion: {}, history: [], bank: BANK_VERSION };
+  }
   function loadStats(){
     try{
       const raw = localStorage.getItem(STORAGE_KEY);
-      if(!raw) return { perQuestion: {}, history: [] };
+      if(!raw) return emptyStats();
       return JSON.parse(raw);
-    }catch(e){ return { perQuestion: {}, history: [] }; }
+    }catch(e){ return emptyStats(); }
+  }
+
+  function buildRenumberMap(data){
+    const list = data && Array.isArray(data.domande) ? data.domande : [];
+    const map = {};
+    list.forEach(q => {
+      if(q && q.n_precedente != null && q.n != null) map[q.n_precedente] = q.n;
+    });
+    return map;
+  }
+
+  // Porta progressi salvati con la numerazione 3.0 (nessun marcatore "bank")
+  // alla numerazione attuale. Le domande senza corrispondente (nuove,
+  // riformulate o tolte) perdono il loro storico. Un oggetto già marcato con
+  // BANK_VERSION torna invariato, quindi la funzione è sicura da richiamare.
+  function migrateStats(s){
+    if(!s || typeof s !== "object") return s;
+    if(s.bank === BANK_VERSION) return s;
+    if(Object.keys(RENUMBER).length === 0) return s; // mappa non ancora caricata
+    const out = emptyStats();
+    Object.keys(s.perQuestion || {}).forEach(id => {
+      const nid = RENUMBER[id];
+      if(nid != null) out.perQuestion[nid] = s.perQuestion[id];
+    });
+    (Array.isArray(s.history) ? s.history : []).forEach(h => {
+      if(!h || typeof h !== "object") return;
+      const ids = Array.isArray(h.ids) ? h.ids.map(id => RENUMBER[id]).filter(id => id != null) : [];
+      out.history.push(Object.assign({}, h, { ids }));
+    });
+    return out;
   }
   function saveStats(){
     localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
@@ -115,7 +154,8 @@
   // Fonde due stati: max di seen/wrong per domanda, unione delle history.
   function mergeStats(local, remote){
     if(!remote || typeof remote !== "object") return local;
-    const out = { perQuestion: {}, history: [] };
+    // Entrambi gli stati arrivano già migrati alla numerazione attuale.
+    const out = emptyStats();
     const ids = new Set([
       ...Object.keys(local.perQuestion || {}),
       ...Object.keys(remote.perQuestion || {})
@@ -189,7 +229,7 @@
           setSyncStatus("Nessun progresso trovato per questo codice. Verrà creato al primo salvataggio.", "");
           return;
         }
-        stats = mergeStats(stats, res.data);
+        stats = mergeStats(stats, migrateStats(res.data));
         localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
         renderStats();
         renderSyncBadge();
@@ -271,10 +311,19 @@
   }
 
   function init(){
-    fetch("data.json?v=17")
+    fetch("data.json?v=18")
       .then(r => r.json())
       .then(data => {
         ALL_QUESTIONS = normalizeQuestions(data);
+        RENUMBER = buildRenumberMap(data);
+        const migrated = migrateStats(stats);
+        if(migrated !== stats){
+          // Solo in locale: un push automatico sovrascriverebbe i progressi
+          // cloud di altri dispositivi non ancora uniti. Il cloud viene
+          // migrato quando l'utente carica il suo codice sync.
+          stats = migrated;
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(stats));
+        }
         buildSearchIndex();
         buildTopicsList();
         renderConfidenceCounts();
@@ -727,7 +776,7 @@
     $("#btn-restart").addEventListener("click", () => { showScreen("setup"); renderStats(); });
     $("#btn-reset-stats").addEventListener("click", () => {
       if(confirm("Azzerare tutte le statistiche salvate nel browser?")){
-        stats = { perQuestion: {}, history: [] };
+        stats = emptyStats();
         saveStats();
         renderStats();
       }

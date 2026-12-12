@@ -27,6 +27,11 @@ function isValidCode(code) {
 // del contenuto (difesa contro XSS stored / payload malevoli).
 function sanitizeProgress(data) {
   const out = { perQuestion: {}, history: [] };
+  // Versione della numerazione domande: senza, il client rinumererebbe di
+  // nuovo progressi gia' migrati. Solo stringhe brevi e innocue.
+  if (typeof data.bank === "string" && /^[\w.-]{1,40}$/.test(data.bank)) {
+    out.bank = data.bank;
+  }
   const pq = data.perQuestion;
   if (pq && typeof pq === "object") {
     for (const id of Object.keys(pq)) {
