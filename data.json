@@ -1,6 +1,6 @@
 {
   "meta": {
-    "titolo": "Esame Incordatore FITP - Banca Domande",
+    "titolo": "Esame Incordatore - Banca Domande",
     "totale": 360,
     "aggiornato": "2026-12-12",
     "versione": "4.0-09-2026",
@@ -543,7 +543,7 @@
         "D": "25\" - 26\""
       },
       "risposta": "B",
-      "motivazione": "Tabella FIT: delfino (RED under 7) = racchette 19\"-21\". [Verificato: slide p.7, doc 1_fisica_attrezzi]",
+      "motivazione": "Tabella dei livelli: delfino (RED under 7) = racchette 19\"-21\". [Verificato: slide p.7, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
       "stato": "Risolta",
       "fonte": "Excel 09/2026 (federico genovese), colonna C",
@@ -914,7 +914,7 @@
         "D": "27\""
       },
       "risposta": "C",
-      "motivazione": "Tabella FIT: coccodrillo (GREEN under 12) = racchette 25\"-26\". [Verificato: slide p.7, doc 1_fisica_attrezzi]",
+      "motivazione": "Tabella dei livelli: coccodrillo (GREEN under 12) = racchette 25\"-26\". [Verificato: slide p.7, doc 1_fisica_attrezzi]",
       "confidenza": "Alta",
       "stato": "Risolta",
       "fonte": "Excel 09/2026 (federico genovese), colonna C",
@@ -1082,7 +1082,7 @@
         "D": "27\""
       },
       "risposta": "B",
-      "motivazione": "Tabella FIT 'Tipologia attività per livello': cerbiatto (ORANGE under 8) = 21\"-23\"; super cerbiatto (SUPER ORANGE under 10) = 23\"-25\". L'opzione 15\"-17\" non corrisponde ad alcun livello della tabella; quella che copre il range del cerbiatto è 19\"-21\"-23\". [Verificato: slide p.7, doc 1_fisica_attrezzi - edge case: nessuna opzione copre esattamente 21\"-25\"]",
+      "motivazione": "Tabella 'Tipologia attività per livello': cerbiatto (ORANGE under 8) = 21\"-23\"; super cerbiatto (SUPER ORANGE under 10) = 23\"-25\". L'opzione 15\"-17\" non corrisponde ad alcun livello della tabella; quella che copre il range del cerbiatto è 19\"-21\"-23\". [Verificato: slide p.7, doc 1_fisica_attrezzi - edge case: nessuna opzione copre esattamente 21\"-25\"]",
       "confidenza": "Alta",
       "stato": "Risolta",
       "fonte": "Excel 09/2026 (federico genovese), colonna C",

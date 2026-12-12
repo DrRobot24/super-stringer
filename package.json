@@ -1,9 +1,9 @@
 {
-  "name": "quiz-incordatore-fitp",
+  "name": "super-string-quiz",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Quiz Incordatore FITP - Super String 1.0",
+  "description": "Super String 1.0 - Quiz incordatore",
   "scripts": {
     "dev": "npx --yes http-server . -p 8000 -c-1 -o",
     "dev:api": "npx --yes vercel dev --listen 8000"

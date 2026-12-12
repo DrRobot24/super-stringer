@@ -311,7 +311,7 @@
   }
 
   function init(){
-    fetch("data.json?v=18")
+    fetch("data.json?v=19")
       .then(r => r.json())
       .then(data => {
         ALL_QUESTIONS = normalizeQuestions(data);

@@ -1,6 +1,6 @@
-# Super String 1.0 · Quiz Incordatore FITP
+# Super String 1.0 · Quiz Incordatore
 
-Applicazione web statica per esercitarsi sulle domande dell'esame ufficiale FITP (Federazione Italiana Tennis e Padel) per la certificazione di **incordatore**.
+Applicazione web statica per esercitarsi sulle domande dell'esame per la certificazione di **incordatore**.
 
 Contiene una banca di **360 domande** (versione 09/2026, vedi [AGGIORNAMENTO_09_2026.md](AGGIORNAMENTO_09_2026.md)), organizzate nei moduli ufficiali del corso:
 
@@ -16,7 +16,7 @@ Nessuna installazione, nessun account, nessun backend: è una pagina HTML che gi
 
 ## Demo
 
-Apri il quiz: https://drrobot24.github.io/quiz_incordatore_fitp/
+Apri il quiz: <https://super-stringer.vercel.app>
 
 ## Come si usa
 
@@ -121,7 +121,7 @@ I progressi (`localStorage` e sync cloud) sono indicizzati per numero di domanda
 
 ## Avvertenze
 
-Progetto indipendente creato a scopo di studio personale. Le domande e le risposte sono state preparate a partire dal materiale didattico dei corsi ufficiali FITP e successivamente riallineate al file delle risposte definitive della commissione d'esame e al file Excel 09/2026, ma **non sono un prodotto ufficiale** della Federazione Italiana Tennis e Padel. Prima dell'esame, verifica sempre le informazioni sulle dispense ufficiali del corso.
+Progetto indipendente creato a scopo di studio personale. Le domande e le risposte sono state preparate a partire dal materiale didattico dei corsi e successivamente riallineate al file delle risposte definitive della commissione d'esame e al file Excel 09/2026, ma **non sono un prodotto ufficiale**. Prima dell'esame, verifica sempre le informazioni sulle dispense ufficiali del corso.
 
 ## Licenza
 
